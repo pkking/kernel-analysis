@@ -1,0 +1,1 @@
+f8aec7573b87 [PATCH] frv: force serial driver inclusion

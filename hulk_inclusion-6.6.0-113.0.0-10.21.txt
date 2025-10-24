@@ -1,0 +1,1239 @@
+f874f12945b5 sched/core: Add sched_change_qos_group() in sched_cgroup_fork()
+bba89d5c242a locking/qspinlock: Fix CNA NUMA node setup before numa_store_cpu_info()
+85c0f905ae0a net/oenetcls: Fix memleak when clean flow table
+4deaf63afcc7 workqueue: Fix kabi broken of enum WORK_OFFQ_POOL_SHIFT
+cbf1ea0c727c samples/bpf: fix cpuinfo_arm64 prog load issue
+cf1aa49f7541 samples/bpf: Fix print issue in bpf_rvi_diskstats
+d7e487f9baf0 fuse: fix issues in fuse_resend_pqueue() implementation
+bab0586161e2 samples/bpf: Fix print issue in dump_partitions()
+a26ee3d2d87a arm64/mpam: Update MB hardlimit and priority default value forcely
+231d2a3593b0 mm: add KABI_* macros to preserve KABI
+555c616200e4 mm: shrinker add a copyright notice
+f3a3763f845e arm64/mpam: Add quirk for hisi cpbm_wd field
+3feaa98a2e66 samples/bpf: Fix print issue in dump_swaps()
+d10ae31e539a net/oenetcls: Fix crash when removing module
+183d7db66a7c arm64: Do not enable hardware xcall/xint in guest temporarily
+15ef092d637b net/oenetcls: clean resource when init ntuple/flow fail
+c9f5e390a63c net/oenetcls: use workqueue for ntuple cfg
+22d4075bf5ef net/oenetcls: remove oenetcls trace hook
+75b4c5128ba4 net/oenetcls: use raw_smp_processor_id() instead of smp_processor_id()
+8668e586e4be arm64/mpam: Add quirk for L3 CSU counters
+9e0a8eb88dc7 arm64/mpam: Add quirk for cmax and cmin
+e2445fb60586 tools/mpam: Add MPAM dynamic adjustment and sampling scripts
+d58b0f4a5cfe arm64/mpam: Half the number of RMIDs for all resources under CDP mode
+d393973c9228 Fix kabi breakage for bpf_map by using KABI_BROKEN_REPLACE and KABI_FILL_HOLE.
+e223ca3a511c scsi: fix kabi broken for no_start_on_resume flag in struct scsi_device
+1155a8fb568e sdei_watchdog: add percpu flag to fix sdei watchdog state in lpi mode
+bd2967e62cdf arm64: Fix actlr_el1 can not set problem in guest
+854b802bf3e6 fs/resctrl: Fix max_threshold_occupancy write operation
+653254562ee3 arm64/mpam: Fix num_rmids when enable CDP mode
+2b7f2328bfbb arm64/mpam: Fix the logic that determines whether an MPAM MSC should initialize
+4debfe07afff Revert "ext4: move mb_last_[group|start] to ext4_inode_info"
+5a43e77466b9 samples/bpf: Add HiSock Redirect sample
+5341a78ff17a openeuler_defconfig: Enable CONFIG_HISOCK
+94ac90c1b608 bpf: Add bpf_*_change_dev kfunc
+67d5f7a97703 bpf: Add bpf_xdp_set_ingress_dst kfunc
+05cc3a47f960 bpf: Add hisock_xdp_buff wrapper for xdp_buff
+82ca0f882db3 bpf: Add bpf_skops_get_ingress_dst kfunc
+554daf0c3d96 bpf: Add HISOCK_EGRESS hook on network egress path
+6392e9e39d92 bpf: Add BPF_PROG_TYPE_HISOCK prog type
+7d41832d0c49 bpf: Add XDP_HISOCK_REDIRECT action
+6cb59cd46aea bpf: Add CONFIG_HISOCK
+705034e5e6c8 net: xfrm: Fix kabi breakage of struct xfrm_state
+4bed6ba0e88f net/oenetcls: introduce oenetcls for network optimization
+d657b850a203 arm64/mpam: Add mb_only boot option
+356c51f7064a hrtimers: Update new CPU's next event in hrtimers_cpu_dying()
+a87ba9553653 drm/connector: fix kabi broken in struct ib_device
+f82627766cd9 net: use __GENKSYMS__ to revert the kabi change
+a5a7ef898a14 samples/bpf: Move bpf_rvi_* progs to bpf_rvi directory
+edda76a1ef34 Revert "selftests/bpf: Use bpf_link__destroy in fill_link_info tests"
+fd5c352eeb44 Revert "selftests/bpf: Add cookies check for perf_event fill_link_info test"
+63431bda379f Revert "selftests/bpf: fix perf_event link info name_len assertion"
+9480c6b00886 ACPI / MPAM: Fix wrong IS_ERR() check in _parse_table()
+cfab8c7096cf hiroce3: Use IS_ERR() to check the return value of kthread_run()
+033bc5dbaa17 bpf-rvi: pidns: fix null-pointer-derefence in pidns_update_load_tasks
+89296fe5eded cgroup/cpuset: Support dynamic affinity feature
+a91091aed1fa sched: More flexible use of CPU quota when CPU is idle
+01f96f348900 xsk: Fix kabi broken
+031ec3f60db8 arm64: mm: HVO: fix deadlock in split vmemmap pmd
+e5aaaffa1a01 mm: HVO: fix hard lockup in split_vmemmap_huge_pmd under x86
+53d2422f3798 net: vlan: Fix kabi breakage of struct vlan_info
+57616a8090e9 sched/psi: change permissions of /proc/pressure/stat
+3d5c51bec974 samples/bpf: Add iterator program for meminfo
+ef5847533f91 bpf-rvi: Add bpf_x86_direct_pages kfunc
+c4e5391b74ba bpf-rvi: Add bpf_mem_vmalloc_{used,total} kfunc
+7aa850a9126f bpf-rvi: Add bpf_mem_commit_limit & bpf_mem_committed kfunc
+af34a7a840fd bpf-rvi: Add bpf_mem_percpu kfunc
+09893ff02def bpf-rvi: Add bpf_mem_failure kfunc
+edd6acd9af85 bpf-rvi: Add bpf_hugetlb_report_meminfo kfunc
+9c449e4d9af5 bpf-rvi: Add bpf_mem_{total,free}cma kfunc
+d97bc9c8827b bpf-rvi: Add bpf_mem_{file_{hugepage,pmdmapped},kreclaimable} kfunc
+508b6933fc90 samples/bpf: Add iterator program for stat
+36211bfe2d34 bpf-rvi: stat: Add stat iterator target
+e553ff4b5e1e bpf-rvi: Add kstat_ & kcpustat_ kfuncs
+34f90dce941b bpf-rvi: Add cpu runqueue related kfuncs
+19895b9974c3 bpf-rvi: Add stat-related misc kfuncs
+1afa15e45da1 bpf-rvi: Add bpf_seq_file_append() kfunc
+be60b1123f28 samples/bpf: Add iterator program for swaps
+5e4cec4acb12 bpf-rvi: Add bpf_page_counter_read() kfunc
+b3aa368c1f9f bpf-rvi: Add bpf_si_memswinfo() kfunc
+92080a6dbe71 samples/bpf: Add iterator program for uptime
+00c32c5569d4 bpf-rvi: cpuacct: Add bpf_task_ca_cpuusage() kfunc
+c0230a975edb samples/bpf: Add iterator program for loadavg
+ef015dbb4151 bpf-rvi: pidns: Add for_each_task_in_pidns and loadavg-related kfuncs
+d758abf3762c bpf-rvi: pidns: Calculate loadavg for each pid namespace
+98e66b4853d4 samples/bpf: Add iterator program for partitions
+cafddc3c1c41 bpf-rvi: block: Look up /dev in reaper's fs->root and filter partitions
+2c5b354eed3e bpf-rvi: block: Add partitions iterator target
+17c9e602b526 samples/bpf: Add iterator program for diskstats
+969159a7bdec bpf-rvi: blk-cgroup: Add bpf_blkcg_get_dev_iostat() kfunc
+89fa7dcff5e5 bpf-rvi: block: Add diskstats iterator target
+9fc96fabefc7 samples/bpf: Add iterator program for cpuinfo_arm64
+34f3240c8b4a bpf-rvi: arm64: Add bpf_arch_flags kunc for arm64
+c1ece0aeb1b0 bpf-rvi: arm64: Add cpuinfo_arm64 iterator target
+225346eb8c1a bpf-rvi: arm64: Add bpf_arm64_cpu_have_feature() kfunc
+82cff79ba41f bpf-rvi: cpuacct: Add task_cpuacct()
+6ed308fc1d6f bpf-rvi: cpuacct: Add bpf_cpuacct_kcpustat_cpu_fetch kfunc
+70780f6924c9 bpf-rvi: proc: add bpf_get_{idle,iowait}_time kfunc
+644152293a1c bpf-rvi: cgroup: Add cgroup_rstat_flush_atomic() kfunc
+ebd40bbe89d8 bpf-rvi: Add bpf_mem_cgroup_from_task() kfunc
+f73fb489bb3d bpf-rvi: cpuset: Fix missing of return for !tsk in task_effective_cpumask()
+806fb8be4896 sched/bpf: Fix kabi breakage for including sched bpf header file
+4e47cb331dc0 sched/ebpf: Add kfunc to set the preferred NUMA node for the task
+8987e5f4298d sched/ebpf: Add bpf_sched_cfs_exec_set_cpumask hook
+50291dca2fd9 net: use __GENKSYMS__ to revert the kabi change
+0f22304e62d3 sched: Support NUMA parallel scheduling for multiple processes
+44ed49d5a096 mm/mem_sampling: preserve kernel subsystem SPE state across perf sampling
+f6b5fd0df9f8 arm64/mpam: Set 1 as the minimum setting value for CMAX
+ef5e3cfd0c6a arm64/mpam: Support partial-core boot for MPAM
+572071b35c6b arm-smmu-v3: adjust ecmdq log level
+f022c4cac9c1 sdei_watchdog: use lockup_detector_retry_init() to init sdei watchdog
+58b05e7bb9e4 ipvlan: Fix out-of-bound bugs in ipvlan_xmit_mode_l2e()
+06d8d7b608ea fd/proc: modify xcall proc file permissions to 640
+cac9b324f706 ucounts: fix mq_perf test error.
+74bfc072aa01 mm/dynamic_pool: Fix free_huge_pages undefflow problem
+7de9fb723946 arm64: Add hardware xcall framework support
+b5fb30ccdb3d arm64: Reserve a kabi in task_struct exclusively for xcall
+9a71c5815896 arm64: Refactor the xcall proc code
+d6150a87d1d9 arm64/mpam: Ensure the err variable is initialized
+8d5b07501328 fs/resctrl: Enqueue mon_event_count() forcefully for MPAM
+ad9d6110c1ed livepatch: fix insn length check
+3ca4e2379db1 mm/dpool: do not use uninitialized variable
+d36f46d6c39f arm64: Fix guest app segment fault when disable_sdei_nmi_watchdog
+c27ddc47dc1b ifs: Defer cgroup ifs enable
+6e54ac134fd2 inspector: hold module refcnt when cpu inspector is running
+ec5074d9367a arm64/mpam: Fix incorrect CPU-to-partid binding under CDP mode
+ce79436fd22f arm64/mpam: Fix typo in resctrl_arch_set_cdp_enabled()
+209230d80a5d mm_monitor/mm_spe: Embed boost events within SPE packets
+8b7da8b02ced mm_monitor/mm_spe: Fix SPE boost enablement and continuation handling
+f05161c95afb net: Fix kabi breakage for defer_free_list in struct net
+6d55c5699f17 fs: Add additional checks for block devices during mount
+8aea64193eba sched/dynamic_affinity: Calculate cpu capacity in real time when realtime tasks are running on this cpu
+947622601c1c sched/dynamic_affinity: fix CI test alway select prefer_cpu problem
+5ebce7edb721 sched/dynamic_affinity: fix preffered_cpu offline problem
+5fc64581c56d memcg: add stock for kmem [un]charging
+631c04ee44eb memcg: add CONFIG_MEMCG_KMEM_STOCK
+bc298fe613e2 interference: Add distribution histogram support
+9c735dcd118d interference: Use hardware timer counter
+a1ad9b2ed459 interference: Add mutex interference track support
+5fd0a00b56ad interference: Add spinlock interference track support
+22bb4892a701 interference: Add cgroup_ifs_enter/leave_lock helper
+4c1855d220ff interference: Disable irq track when irqtime disabled
+ce6fd9ce25da modify xcall proc file permissions to 640
+55ac7bb6db74 modify xint proc file permissions to 640
+3ef09d014d92 xfs: handle attr node/leaf blocks atomically during inactive
+bb595006ae71 xfs: factor out xfs_attr3_leaf_init
+b3aa1a534883 xfs: factor out xfs_da3_node_entry_remove
+a88d2cea7d5a Revert "xfs: factor out __xfs_da3_node_read()"
+92d74966167c Revert "xfs: atomic drop extent entries when inactiving attr"
+fb8560193180 smb: client: fix use-after-free in cifs_oplock_break
+561c8e2736e6 config: Set TSM_REPORTS=m and ARM_CCA_GUEST=m
+7ffff28ff120 smb: client: fix use-after-free in crypt_message when using async crypto
+45e1aadcead0 arm64/mpam: Add quirk for MPAM MSMON_MBWU monitor NRDY bit
+33f6871f62e0 arm64/mpam: Fix L2 monitor issue under CDP mode
+72182ef109c9 Fix compile problem for psi_grained
+5ada556da5f1 config: Enable CONFIG_VIRT_DRIVERS
+030f4b3eac30 irqchip/gic-v3: Fix xint sleeping function called from invalid context
+3dc232032403 perf stat: Fix incorrect display of bperf when event count is 0
+2c218d2f71ab perf stat: Increase perf_attr_map entries
+f2009c26f7f7 cachefiles: Fix the incorrect return value in cachefiles_ondemand_fd_write_iter()
+7d4f489bd5cf pci:vga fix race condition in vga_arb_write
+d6588070141a arm64: kaslr: fix nokaslr cmdline parsing
+4943e785b8d1 iommu/arm-smmu-v3: Fix the problematic platform detection logic
+5063408e4b3c iommu/arm-smmu-v3: Fix the extra atc tlb flush
+0da5d19aecb3 Revert "gicv3: add lpi support for cvm guest"
+78aa3911cbd8 Revert "virtcca feature : disable swiotlb for passthrough device"
+f73c5f16f573 mm/mem_sampling: Fix inaccurate sampling for NUMA balancing and DAMON
+f597613cc308 mm/mem_sampling: Prevent mem_sampling from being enabled if SPE init failed
+ae6aaa776139 mm/mem_sampling: add trace event for spe based damon record
+5589766bf933 mm:userswap: change VM_USWAP_BIT to bit 61
+db839a675e0e arm64: xcall: Fix GPR touch as the original step
+6e820bd154d5 arm64: Fix unmet direct dependencies for DEBUG_FEATURE_BYPASS
+f020d03d5761 af_unix: Read 0 bytes with MSG_PEEK loops if last skb is OOB
+6702eb4d205e fs/resctrl: Fix return value in rdtgroup_pseudo_locked_in_hierarchy()
+3b0bd3709f47 interference: Rewrite smt interference account logic
+1161d3542f40 interference: Fix the compilation warning of sched_task_is_throttled()
+e6798742026d sched: Fix might sleep in atomic section issue
+80bb22b8b06f sched: Consider task affinity in wake_soft_domain()
+90136ddd778b sched: Fix soft domain group memleak
+75579f3d0e76 sched: Rework cpu.soft_domain_nr_cpu
+3fbcef632472 sched: Add cmdline sched_soft_domain switch for soft domain feature
+e1601bbbb1f4 Revert "nfs: ignore SB_RDONLY when mounting nfs"
+9f9a8edca1f0 Revert "nfs: pass flags to second superblock"
+dbd923e2bdf9 Revert "nfs: fix the loss of superblock's initialized flags"
+da5038956e65 fs/resctrl: L2_MON does not support the limbo mechanism
+96b913a6b468 mm/mm_spe.c: remove redundant checks and debug prints in mm_spe probe
+ef8a8247c8e1 Remove useless file
+a738bf79a0d7 iommu/arm-smmu-v3: Fix global-out-of-bounds access in arm_smmu_group_get_mpam()
+8d3b52aff057 fs/resctrl: Prevent idle RMIDs from not being released in time from limbo
+689dfa5e9e27 arm64/mpam: Update the chip condition judgment in resctrl_arch_would_mbm_overflow()
+c3f8f5c91794 arm64/mpam: Add MPAM manual
+8fc2b5c67389 SELinux: Add check for the user data passed to kcalloc in hashtab_init
+4dfeadf32df2 bpf: Fix kabi breakage for changes_pkt_data in struct bpf_prog_aux
+b875cddfe82a sched: fair: Use rq_clock_task to account rq->idle_avg
+fd27647cf6d9 interference: Fix IFS cannot show in cgroup v1 sub-cgroup
+3833b8f02e62 interference: Fix compilation issue
+1af126cf8ded iommu: Fix kabi breakage for release_domain in struct iommu_ops
+2381bf0ff3ef arm64: entry: Fix ACTLR_XCALL_XINT not set build problem
+8c44479505cc fs/resctrl: Add missing rdt_last_cmd_clear() after rdtgroup_kn_lock_live()
+4c3d18ad7785 fs/resctrl: Restore default settings for all resctrl_res_level
+e1e863f86b84 fs/resctrl: Free mbm_total and mbm_local when fails
+4728fa842d64 config: Configurate CONFIG_SCHED_SOFT_DOMAIN
+94bce7bd6ecb sched: fair: Disable numa migrate for soft domian task
+2bd01fbe4c47 sched: fair: Select idle cpu in soft domain
+75dba694393d sched: Attach task group to soft domain
+645a1ba256ef sched: topology: Build soft domain for LLC
+10044c25f592 mm: tool: add task_thpctl to control thp per process
+de7bb950d00b mm: add thp process control interface module
+c8f96adca7fa arm64/watchdog: fix watchdog failure in low power scenarios
+55ccbee0965c openeuler_defconfig: Disable CGROUP_IFS config by default
+28d4e4995d76 interference: Add cgroup v1 support for CGROUP_IFS
+5a1d0589eae6 interference: Add irq interference track support
+4c89400decb9 interference: Add sched wakelat interference track support
+b1415ae822e0 interference: Exclude throttle time from rundelay
+e7da15cb8e4e interference: Add sched throttle interference track support
+7963dcc65010 interference: Add sched sleep interference track support
+945d608d5c7b interference: Add sched rundelay interference track support
+edff31302c6d interference: Add smt interference track support
+805b20db8a88 interference: Add cgroup-based inteference statistics framework
+17e0aa508d76 cgroup: Export cgroup_addrm_files as internal interface
+a9a2dfd7b124 cgroup: Export cgroup_init_cftypes as internal interface
+362be26055b2 interference: Add CGROUP_IFS_DEFAULT_ENABLED config
+6c30208de644 interference: Add CGROUP_IFS config
+26bc464efcbc config: Turn on CONFIG_BPF_RVI for openeuler_defconfig
+e89763570ead samples/bpf: Add iterator program for cpu_online
+2e9e31a88708 samples/bpf: Add iterator program for cpuinfo_x86
+c7103b690d36 bpf: Add bpf_arch_flags kunc for x86
+9d3b0e8891b8 bpf: Add cpuinfo_x86 iterator target
+177620f04767 bpf: pidns: Add {bpf,get}_current_level1_reaper()
+cb2b3e306ed2 bpf: Add bpf_cpumask_weight() kfunc
+0ea52fdbeffa cpuset: Add task_effective_cpumask()
+0999aa9df887 bpf: cpuset: Add bpf_cpuset_from_task() kfunc
+527471b011dd bpf: Add generic_single_iter
+d2733d195658 bpf: Add CONFIG_BPF_RVI
+3ecc6cd814eb ucount: fix kabi for ucounts
+d8043c5873a0 ucounts: reinplement rlimit with percpu_counter
+8be53ca783a2 ucounts: add input for inc_rlimit_[get_]ucounts_limit
+7eafa6e598c5 ucounts: add CONFIG_UCOUNTS_PERCPU_COUNTER
+6a28cc73769c task_work: Fix kabi breakage in enum task_work_notify_mode
+7f2e02718bba arm64: entry: Support hardware xcall and xint
+c294b5b18fc8 arm64/Kconfig: Add turbo features submenuconfig
+c5ddaba710fe Revert "xfs: update the last_sync_lsn with ctx start lsn"
+0f5fea890fd3 ext4: move mb_last_[group|start] to ext4_inode_info
+da6eb19e6550 ext4: add ext4_try_lock_group() to skip busy groups
+ec8cf750710c arm64/mpam: Update QoS partition default value
+5c0c6a61454c arm64/mpam: Set 1 as the minimum setting value for MBA
+ae6bcabac715 arm64/mpam: Fix num_rmids information
+bd359a3fe439 fs/resctrl: Fix the crash caused by mounting resctrl but not support RDT
+4068260d6084 config: enable FS_STACK at correct position
+7f748697ca26 fuse: config: enable FUSE_PASSTHROUGH and FS_STACK
+7f5b71b482d7 x86/ptrace: Fix kabi breakage in struct pt_regs
+baa392668ed4 Revert "scsi: sg: Enable runtime power management"
+5932959040c1 net: Fix kabi breakage in struct netlink_dump_control
+0240eb092e67 net: Fix kabi breakage in struct netlink_callback
+398460273d69 Add CFTYPE_NOT_ON_ROOT for qos_level
+53958d867702 config: Enable memory sampling based pmu for numa balance and damon by default
+c99ab2e30089 arm-spe: Export boost SPE sampling info via tracefs tracepoint
+b963a30f4ded arm-spe: Add kernel cmdline option to enable SPE boost
+9081b8b4bfef arm-spe: Boost SPE add TLB hot page and remote access tracking
+dba69db9a5fc mm/damon/vaddr: Add demotion interface for migrating cold pages to target nodemask
+5de717ceb499 mm/damon/vaddr: Extend mem_sampling sysctl to support DAMON
+2e9ef6c3ea08 mm/damon/vaddr: Support hardware-assisted memory access sampling
+8f658c6fbade mm/numa: Add tracepoints for access sampling and NUMA page migration
+390982f28c57 mm/mem_sampling: Add sysctl control for NUMA balancing integration
+b8a66f541320 mm/numa: Enable mem_sampling-based access tracking for NUMA balancing
+5e73787bd539 mm/numa: Use mem_sampling framework for NUMA balancing
+02f32cc0235e mm/mem_sampling:: Add proc and cmdline interface to control sampling enable
+6e081eaedd60 sched: Enable per-process mem_sampling from sched switch path
+edd7f662a680 mm/mem_sampling: Add sched switch hook to control sampling state
+5c9754d56876 mm/mem_sampling: Add eBPF interface for memory access tracing
+2f7071965d8f mm_monitor/mm_spe: Introduce arm_spe_user to abstract SPE usage
+cc5f4f44852f mm_monitor/mm_spe: Add PMU based memory sampling abstract layer
+36939d2844c5 mm_monitor/mm_spe: Init per-CPU buffers and SPE state
+b8a759002c48 mm_monitor/mm_spe: Introduce standalone SPE profiling framework
+09b156b80677 bpf: Fix kabi breakage in struct bpf_subprog_info
+da9280f0c8c9 trace: Fix kabi breakage in struct trace_iterator
+9bbca0a32383 kvm: x86: fix infinite loop in kvm_guest_time_update when tsc is 0
+4febc632fec2 Revert "tmpfs: fault in smaller chunks if large folio allocation not allowed"
+2c4d4c6c01d4 arm64/mpam: Refuse to enter powerdown state after L2 msc updated
+da724bb7adfe arm64/mpam: Refuse cpu offline when L2 msc is enabled
+8bf66c9a68ff fs/resctrl: Add l2 mount option to enable L2 msc
+556688623b2b fs/resctrl: Create l2 cache monitors
+e8c8e4ad4291 x86/resctrl: Add a handling path of default label in get_arch_mbm_state()
+e375b4292568 init/Kconfig: Add SMP to the dependencies of QOS_SCHED
+614884a3e6a6 mpage: fix softlockup in mpage_readahead()
+b2d8d61e801f arm64/mpam: Add limit feature
+2d768b7ae7b7 arm64/mpam: Add PRIO feature
+088abc079140 arm64/mpam: Add mbw_min and cmin features
+83c4315c75ba arm64/mpam: Add CMAX feature
+f259cf8fdfb7 fs/resctrl: As a pre-patch for expanding MPAM's QoS capability
+7378dbc1b408 irqchip/mbigen: add check before deference 'mgn_chip'
+01a457538e56 ext4: fix the logic to determine whether buffered IO can use iomap
+3aae4b88942c ext4: Restore the deleted check paths of the xattr.
+5e0e3aa64e83 fs/resctrl: Fix configuration to wrong control group when CDP is enabled
+42efa818993e arm64/mpam: Add debugging information about CDP monitor value
+8abe00037345 arm64/mpam: Fix allocated cache size information
+c03b6842ebc4 fs/resctrl: Fix kmemleak caused by closid_init()
+ac3a4afb3259 arm64/mpam: Correct the judgment condition of the CMAX feature
+cad10be25d67 arm64/mpam: Set the cpbm width of msc class with the minimum
+63ef510d1526 fs/resctrl: Determine whether the MBM monitors require overflow checking
+408586b091be arm64/mpam: Optimize CSU/MBWU monitor multiplexing
+fa1a3b356ebb arm64/mpam: fix impossible condition in resctrl_arch_rmid_read()
+68f59b217cd5 arm64/mpam: fix impossible condition in get_cpumask_from_cache_id()
+c3766a79be20 arm64/mpam: fix memleak in resctrl_arch_mon_ctx_alloc_no_wait()
+03c9a9a9bb1c perf/x86: Fix open counting event error
+f60c9e007489 erofs/cachefiles: Change the unmark inuse sequence in erofs ondemand mode
+6abf8cd65235 Revert "cifs: Prevent NULL pointer dereference caused by cifs_sb->rsize is 0"
+ab25ef53dfe0 iommu: Fix kabi broken of struct iommu_ops
+1b866beed2b4 fs/resctrl: Move iommu_groups back when their associated RDT group is deleted
+77ffe8001238 fs/resctrl: Fix the iommu_group parsing process
+9d57b76cb92d iommu/arm-smmu-v3: Check pointer valid before dereferencing it
+9b2d7a0f3097 arm_mpam: Select CONFIG_RESCTRL_IOMMU on the ARM64 by default
+01cf5be5c34d block: fix resource leak in blk_register_queue() error path
+4833391f5a1e PCI: AER: fix deadlock in do_recovery
+fe4fa7481191 !15754 v3  Support the FEAT_HDBSS introduced in Armv9.5
+9a06fa400db7 jbd2: fix off-by-one while erasing journal
+5d6fce7c7040 iomap: do not interrupt IOMAP_ZERO
+f3468c7428e3 ext4: fix potential memory exposure issues during truncate in iomap mode.
+0eefdad52562 ext4: do not always order data when partial zeroing out a block
+f805cbf47dbc RDMA: Export ib_device_get_netdev()
+1d334a25caf9 arm64/kabi: use KABI_EXTEND to skip KABI check
+8d2e1e3b26a9 arm64/config: add config to control whether enable HDBSS feature
+6d60015590c3 arm64/kvm: support to handle the HDBSSF event
+bd6106e348d7 arm64/kvm: using ioctl to enable/disable the HDBSS feature
+74a1397438e0 arm64/kvm: support set the DBM attr during memory abort
+16ab2a2fee8b arm64/sysreg: add HDBSS related register information
+3d0b6504921e fs/dcache: fix bad unlock balance in shrink_dentry_list()
+25b1353d26ec Revert "ext4: Fix race in buffer_head read fault injection"
+d8140a0ea4ec hrtimer: Fix kabi broken of struct hrtimer_cpu_base
+8c445538a3b6 mm/hugetlb: use arch_make_huge_pte() in __hugetlb_insert_pfn()
+d25d7bb0c8f0 perf,x86: Fix kabi breakage in struct uprobe_task
+3319eda60a52 cifs: Prevent NULL pointer dereference caused by cifs_sb->rsize is 0
+a8a20a23bd01 arm64/mpam: Try reading again if monitor instance returns not ready
+4f0960840ace arm64/mpam: Add write memory barrier to guarantee monitor results
+5d0fa28f08bc arm64/mpam: Improve conversion accuracy between percent and fixed-point fraction
+dbb480977ec1 arm64/mpam: Fix out-of-bound access of cfg array
+bd0e745d4dd3 arm64/mpam: fix bug in percent_to_mbw_max()
+2d641fb4003e arm64/mpam: fix MBA granularity conversion formula
+a345fadeca90 arm64/mpam: Fix out-of-bound access of mbwu_state array
+74c0a1abcc21 arm64/mpam: Add judgment to distinguish MSMON_MBWU_CAPTURE definition
+3df1d1b76fbc arm64/mpam: Support MATA monitor feature for MPAM
+9d672495f39f fs/resctrl: Adapt to the hardware topology structures of RDT and MPAM
+4800e1828906 kobject: Fix global-out-of-bounds in kobject_action_type()
+2bb81a216cca sched/qos: Fix qos throttling in SMT expelled
+5cb1986eab11 hungtask: fixed offline group hung task issue under high load scenarios
+2da72dd59592 trace: Fix kabi breakage for trace_event_fields
+da47796c8d1b net: Fix kabi breakage in struct net
+732a1aa179c1 memcg: fix memcg_swapmax_read() not declared warning
+87db4635bc89 bpf: Fix kabi breakage in struct bpf_prog_aux
+7d2ee5c8baaa Revert "Revert "driver core: Fix uevent_show() vs driver detach race""
+5179128fd9e9 sched: qos sched support online task to preempt offline task
+4030e95022d2 cgroup/cpuset: remove kernfs active break
+b38865b0103a sched: Fix bpf cpustats refcount leak
+f9a4843c31b9 Revert "ext4: drop EXT4_MF_FS_ABORTED flag"
+8aeecaaead1d Revert "ext4: warn on read-only filesystem in ext4_journal_check_start()"
+21eaef8faa90 Revert "ext4: drop read-only check in ext4_init_inode_table()"
+3c3a8583ee1f Revert "ext4: drop read-only check in ext4_write_inode()"
+24fe779977ad Revert "ext4: drop read-only check from ext4_force_commit()"
+e9c1b3c3be0a Revert "ext4: replace read-only check for shutdown check in mmp code"
+5e22eda75c80 Revert "ext4: don't set SB_RDONLY after filesystem errors"
+a15afed481f8 sb_writers: fix kabi broken
+6994114f2e72 Revert "NFSv4: release seqid when open failed for nfs4.0"
+5287a532fa5f Revert "nfs: fix rpc_task use-after-free when open and close different files concurrently"
+ad702842b0fd iomap: fix zero padding data issue in concurrent append writes
+3121af55f328 kabi reserver space for i2c
+7388fea23fcc statx: kabi: KABI reservation for kstat
+59a2a3e8b1c3 kabi: reserve space for uprobes.h
+078ad81846b8 kabi: reserve space for internal.h
+279803fa9890 kabi: reserve space for perf_event.h
+a2bbb3a7e3d3 net/kabi: Reserve space for net structures
+f8cb61566576 kabi: net: reserve space for xdp subsystem related structure
+9d62feb29237 cgroup: add more reserve kabi
+e52b70344587 Revert "cgroup: fix uaf when proc_cpuset_show"
+45a269b6bc9d seq_file: kabi: KABI reservation for seq_file
+6b0247f6d557 iommu: Reserve extra KABI entry for struct iopf_group
+51914230fbc7 bpf: Add kabi reserve padding for uapi struct bpf_link_info
+5602ffe89e6f cachefiles: add support for buffer I/O in ondemand mode
+b49c0e63146c fscache: clean up for fscache_clear_volume_priv
+eb7f20a8a99d fscache: Add the synchronous waiting mechanism for the volume unhash in erofs ondemand mode
+bcbc151d4d7e cachefiles: Introduce "dir_has_put" in cachefiles_volume
+79f5c88b5a71 erofs: remove EXPERIMENTAL feature warning for fscache-based
+9d05d3b9a64f cachefiles: Add restrictions to cachefiles_daemon_cull()
+78c054ed0bd7 erofs: add erofs_ondemand switch
+3af8d2e6eb83 erofs: add erofs switch to better control it
+4248e3f04287 fscache: modify the waiting mechanism with duplicate volumes
+7811a515b8f0 cachefiles: modify inappropriate error return value in cachefiles_daemon_secctx
+213510c3bcb9 fscache: add a memory barrier for FSCACHE_VOLUME_CREATING
+a94b6e8ae792 nfs: fix the loss of superblock's initialized flags
+0663e5bc1a06 mm/dynamic_pool: use __GENKSYMS__ to revert the kabi change
+9ca5f8039148 kabi: enable KABI_COMPAT series by default on x86_64 & ARM64
+8cf1c6f499fa kabi: restrict the KABI fix to a specific architecture and dist
+47983efab9d4 Align per_cpu osq_node to 64 Byte size cacheline
+0e927cb90dc5 sched: Optimize the latency of select_task_rq and pick_next_task.
+2f312afa50d6 mm: fix kabi breakage due to struct per_cpu_pages
+82b452b09f87 xfs: Fix data overflow in xfs_mod_fdblocks()
+6cbccbca2fa4 Revert "xfs: split xfs_mod_freecounter"
+ed2c45f829ea Revert "cgroup: Fix AA deadlock caused by cgroup_bpf_release"
+ab0055f94489 openeuler_defconfig: remove GCC_ASM_GOTO_OUTPUT_WORKAROUND for x86 and arm64
+db044923f2ea bpf: Fix kabi breakage in enum bpf_type_flag and bpf_arg_type
+091c0edb1a5d arm64: entry: Fix some warnings when enable nohz full CPU
+4382392c3630 Fix UAF in __update_blocked_fair
+17edb7eddfe9 Fix SCHED_WARN_ON(cfs_rq->throttled_clock) in throttle_cfs_rq
+04da62af4bfe sched/fair: Fix qos_timer deadlock when cpuhp offline
+f928f8e10b0b genirq/proc: Fix warning of no previous prototype for register_irqchip_proc()
+572285b5f63a bpf: Fix kabi breakage in enum bpf_type_flag and bpf_arg_type
+67e0c6872f92 blk-io-hierarchy: support hierarchy stats for bio lifetime
+d8d1551b02a4 blk-io-hierarchy: support new rq based stage rq_driver
+77b41c3cc7b6 blk-io-hierarchy: support new rq based stage requeue
+136ffbfbf841 blk-io-hierarchy: support new rq based stage hctx
+4849eb091762 blk-io-hierarchy: support new rq based stage kyber
+c84113da654a blk-io-hierarchy: support new rq based stage bfq
+96c03d4b27ad blk-io-hierarchy: support new rq based stage mq-deadline
+3148796554c9 blk-io-hierarchy: support new rq based stage plug
+393b259e3bd1 blk-io-hierarchy: support new bio based stage gettag
+508d46081d6d blk-io-hierarchy: support new bio based stage iocost
+449f81e0a56e blk-io-hierarchy: support new bio based stage wbt
+1bf8f90fb90c block-io-hierarchy: core hierarchy stats and iodump implementation
+21dcd8a77455 block: support to record when request is completed
+ab67983fa312 block: support to recored bio allocation task in request
+cb07babfc03f block: support to recored bio allocation time in request
+f7e944b439b1 block: support to recored bio allocation task
+6e6012df58b8 block: support to recored bio allocation time
+fba980081516 block: fix kabi broken after caching ns time in blk_plug
+974e58e1da2a blk-io-hierarchy: support hierarchy stats for blk-throttle
+079462747c15 nfs: ignore SB_RDONLY when mounting nfs
+573573887e0b nfs: pass flags to second superblock
+63f9ef213a47 arm64: Add debugfs dir for xint
+3053668e6b21 arm64: Introduce Xint software solution
+cf5f2d9ff017 arm64: Faster SVC exception handler with xcall
+5c3cf2289298 arm64: Introduce xcall a faster svc exception handling
+6f06e093b370 sched/ebpf: Support task selection programmable
+ace175278fa1 sched: Add kfunc to get cpu statistics
+28dac7aee457 sched/topology: Prevent race condition in sched_domain topology
+e92e03af4db2 rseq/mm_cid: change KABI consistency interface
+8fc0da9fb44b ima: rot: remove misguiding message printing
+4d1c47364ce3 bpf: Fix kabi breakage in struct bpf_verifier_state and bpf_verifier_env
+922c0400976c ima: fix a compilation error with ima_bprm_creds_for_exec()
+3f0b1b3debe9 mm: enable PMD anouymous mapping by default
+24ac42fb86c6 ima: rot: Adapt VirtCCA into Rot
+7c8da9dc611f ima: Rename ima_cvm to ima_virtcca
+e23277a48529 ima: rot: Make RoT kick in
+40151ef24c1a ima: rot: Prepare TPM as an RoT
+036012386e44 ima: rot: Introduce basic framework
+4f60703992f4 fix kabi breakage due to exec is_check
+b89997c5e3ff IMA support script execution check
+f11749760361 sched: smart_grid: Prevent double-free in sched_grid_qos_free
+a6fee6e3831e Revert "exec: Remove redundant check in do_open_execat/uselib"
+4f97f8597cf1 nfs: fix rpc_task use-after-free when open and close different files concurrently
+8a6f6a9db172 NFSv4: release seqid when open failed for nfs4.0
+403de23f5a4d bpf: Fix kabi breakage in struct bpf_insn_access_aux
+ceb11276d380 drm/amd/display: Revert "drm/amd/display: Fix potential index out of bounds in color transformation function"
+7a35fa06727d rseq/mm_cid: change the mm_cid macro default status and keep KABI consistent
+c3e09d6202da bpf: Fix kabi breakage in struct bpf_insn_access_aux
+145fa8840675 bpf: Fix kabi breakage in struct bpf_func_state
+7e40445fa193 bpf: Fix kabi breakage in struct bpf_map
+49e3c010b51e openeuler_defconfig: Disable CONFIG_DEBUG_INFO_BTF_MODULES
+a81cf1590dd8 Fix kabi breakage in struct bpf_map
+daa64b100940 Revert "ima: Avoid blocking in RCU read-side critical section"
+c8791350cc65 mm: mem_reliable: Initialize reliable_nr_page when mm_init()
+b7d436930838 mm: page_cache_ra_order: Restore 'PF_MEMALLOC_NOFS' flag in 'fallback' branch
+18421249fcf0 sched: Support to enable/disable dynamic_affinity
+01fac170742c fs: fix kabi kroken in struct offset_ctx
+061f7a680d24 arm64/mpam: Fix redefined reference of 'mpam_detect_is_enabled'
+61fe050430f0 efi/libstub: add checking validity of memory regions
+ab331ac5b797 arm64/mpam: Check mpam_detect_is_enabled() before accessing MPAM registers
+8888a342b9fd Revert "arm64: head.S: Initialise MPAM EL2 registers and disable traps"
+61acad152f49 mm/migration: do not folio copy in MIGRATE_SYNC_NO_COPY mode
+e644e58598a3 cgroup/psi: add PSI_STATE_LAST for kabi reserve
+7944c724e4b6 tmpfs: fault in smaller chunks if large folio allocation not allowed
+7157f49f4dad mm: set hugepage to false when anon mthp allocation
+dc801cc21b01 mm/huge_memory: allow to enable 64K anouymous mapping align alone
+09350a7c5145 mm/huge_memory: mTHP user controls to pagecache large folio
+d48df6cd3f27 ext4: Fix race in buffer_head read fault injection
+26299423f1a0 mm/shmem: replace HPAGE_PMD_ORDER with PMD_ORDER in shmem_alloc_folio()
+9fad184e7c86 mm: huge_memory: add memory reliable count in __discard_anon_folio_pmd_locked()
+3b6fa5506d80 mm: limit order to 0 when allocated from dynamic pool
+b27a936dd3b4 mm_types: Fix kabi breakage in struct mm_struct
+39793ec5d55c nfs: fix memory leak in error path of nfs4_do_reclaim
+42b8645e4b49 ext4: Track data blocks freeing operation in journal
+10407a72b233 mm/dynamic_pool: use batch to add free pages to dpool
+8c19d54b4882 ext4: Fix wrong da count caused by concurrent racing on extent tree
+a3a2a23f9d04 mm: userswap: page_add_new_anon_rmap() -> folio_add_new_anon_rmap()
+c7fcbe104175 mm: shmem: Merge shmem_alloc_hugefolio() with shmem_alloc_folio()
+cee27f619b0a perf: Fix kabi broken of struct perf_event
+e78faefb2835 ext4: Fix WARNON in generic write begin path for iomap mode
+df42d7a55559 mm/huge_memory: fix comment errors of thp_mapping_align
+9c47110538c5 iomap: improve iomap_folio_mkwrite_iter and ifs_clear_range_dirty
+a4f7f98e865f iomap: optimize setting uptodate bit
+b4cf4792d571 iomap: reduce unnecessary state_lock when setting ifs uptodate and dirty bits
+b851791957c5 iomap: don't mark blocks uptodate after partial zeroing
+37c3a17b4b4f ext4: ext4_iomap_map_blocks: Fix null pointer deference in nojournal mode
+36a5b39889fc tty: fix kabi breakage in struct tty_operations
+c4ed7b5949a3 ext4: flexibly control whether to enable dioread_nolock by default
+8f9b67534369 net: fix kabi breakage in struct dst_ops
+9a35bd9eba48 Revert "[Backport] selftests/bpf: adjust dummy_st_ops_success to detect additional error"
+b308873a3639 Revert "[Backport] selftests/bpf: dummy_st_ops should reject 0 for non-nullable params"
+d297028247f1 Revert "ARM: spectre-v2: turn off the mitigation via boot cmdline param"
+57eb1dd74e31 Revert "security: restrict init parameters by configuration"
+e228d9dfc0aa Revert "asm-generic: add .data.rel.ro sections to __ro_after_init"
+04855b010e6a Revert "arm-soc: exynos: replace open coded VA->PA conversions"
+bed5f818c94b Revert "arm-soc: mvebu: replace open coded VA->PA conversion"
+8bdb3595f5d5 Revert "arm-soc: various: replace open coded VA->PA calculation of pen_release"
+bcd987e716d7 Revert "ARM: kernel: switch to relative exception tables"
+74493bda7759 Revert "ARM: kernel: make vmlinux buildable as a PIE executable"
+5fcb1f6efd2c Revert "ARM: kernel: use PC-relative symbol references in MMU switch code"
+78438fb00c7d Revert "ARM: kernel: use PC relative symbol references in suspend/resume code"
+4c39d2fefde2 Revert "ARM: mm: export default vmalloc base address"
+c0674f930395 Revert "ARM: kernel: refer to swapper_pg_dir via its symbol"
+a1b26605c173 Revert "arm: vectors: use local symbol names for vector entry points"
+a7e1767b64c0 Revert "ARM: kernel: implement randomization of the kernel load address"
+f0116680ed8f Revert "ARM: decompressor: explicitly map decompressor binary cacheable"
+08089e02711e Revert "ARM: decompressor: add KASLR support"
+6646cc5a4e64 Revert "No idea why this broke ..."
+2537c4eaaba2 Revert "arm32: kaslr: When boot with vxboot, we must adjust dtb address before kaslr_early_init, and store dtb address after init."
+2b29d80bae21 Revert "arm32: kaslr: pop visibility when compile decompress boot code as we need relocate BSS by GOT."
+068c3a197024 Revert "arm32: kaslr: print kaslr offset when kernel panic"
+dcf692472159 Revert "arm32: kaslr: Fix the bug of symbols relocation"
+6e57b04ee574 Revert "arm32: kaslr: Fix clock_gettime and gettimeofday performance degradation when configure CONFIG_RANDOMIZE_BASE"
+7263e22b0996 Fix kabi breakage in struct bpf_link and bpf_link_ops
+eb5ed48864af smart_grid: introducing rebuild_affinity_domain
+c6b4cc535767 mm/dynamic_pool: check page_from_dynamic_pool() on migration
+e5b0acf10101 mm/dynamic_pool: replace task_in_dynamic_pool() with mm_in_dynamic_pool()
+4e2197ace646 openeuler_defconfig: add new config
+4758333fd294 iommu/arm-smmu-v3: Fix the compile warning
+14554f1c8b05 iommu/arm-smmu-v3: Reducing the CMD_SYNC times
+9ca4598bfe83 mm: filemap: optimize semantic when thp_exec_enabled is set to 3
+4c65f99900f5 PCI/ROM: Fix PCI ROM header check bug
+2021953e542f x86: resctrl: Fix illegal access by the chips not having RDT
+da9b6a5c2714 xfs: fix mount hung while sb recover fail
+85e566f79665 iommu/arm-smmu-v3: Change the style to identify the the hisi_platform
+a06ebc4445ce ext4: improve sub-polio check in ext4_iomap_write_begin()
+a8a666d67861 iomap: add iomap_is_fully_dirty()
+0b4d2d8fba90 iomap: correct the dirty length in page mkwrite
+54162b0670f1 iomap: advance the ifs allocation if we have more than one blocks per folio
+71be4d0f9998 iomap: support invalidating partial folios
+bc13e40d259e iomap: correct the range of a partial dirty clear
+f7ad7aa3f513 net/smc: enable the smc-lo on the x86 and arm64 platforms
+02b9f90aca9c ipvlan: Modify the value of ipvlan modes
+7b50273e8d7a block: enable BLK_IO_HUNG_TASK_CHECK by default
+24b2bfceaf00 cgroup: Fix AA deadlock caused by cgroup_bpf_release
+b4ce30cc7ee2 mm: mem_reliable: Make counting reliable task usage compatible with folio
+42349cf49118 net: fix wrong return value in bpf_sock_ops_get_uid_gid
+fb15ae65a57f block: disable BLK_IO_HUNG_TASK_CHECK by default
+0ed35fa44233 block: add a switch to enable hungtask check for io
+7ebbf186c71a Revert "ACPI: processor: Add support for processors described as container packages"
+24c448de81d4 cgroup: fix uaf when proc_cpuset_show
+80d2a63ea100 cifs: fix pagecache leak when do writepages
+0ff48aa37764 psi: using cpuacct_cgrp_id under CONFIG_CGROUP_CPUACCT
+258c2aa15d49 livepatch: Enable CONFIG_LIVEPATCH_ISOLATE_KPROBE in openeuler_defconfig
+53e5eceeda69 livepatch: Avoid patching conflicts with kprobes
+c6b727b33120 sched: smart_grid: fix potential NULL pointer dereference
+bec8c2ce1f02 memcg: attach memcg async reclaim worker to curcpu
+6905af98a979 ext4: Skip moving extents if page writeback failed
+ef664ff4fae7 openeuler_defconfig: fix checkdefconfig fail
+d82aacb97a94 IMA: Introduce a config to bypass i_version detection for Overlayfs issue
+a80f1369696a mm/mlock: return EINVAL for illegal user memory range in mlock
+fc1c5dc839ca arm64/mpam: skip mpam initialize under kdump kernel
+407390d1ce57 arm64: cpufeature: Both the major and the minor version numbers need to be checked
+501f48c24805 mm/dynamic_pool: clear PG_hugetlb when promote hugepages
+a7ba1594e000 xfs: Fix file creation failure
+b7b0c386eeff net/sched: fix kabi change in struct Qdisc
+e85c21ba8946 mm/mempolicy.c: fix the out-of-bounds access issue in mpol_parse_str
+07e21138e538 Revert "mm: support multi-size THP numa balancing"
+bdcd87c8cfe7 !7966 [OLK-6.6] openeuler_defconfig: Modify openeuler-defconfig
+125855c90168 openeuler_defconfig: Modify openeuler-defconfig
+0045db953223 sched: QOS_SCHED_DYNAMIC_AFFINITY depend on FAIR_GROUP_SCHED
+b629c0843dd3 Revert "sched: QOS_SCHED_DYNAMIC_AFFINITY depend on FAIR_CGROUP_SCHED"
+c788da371aa9 config: Disable COBFIG_ARCH_CUSTOM_NUMA_DISTANCE for arm64
+0ed9b4b187a7 sched/numa: Fix numa imbalance in load_balance()
+38098f83388c Revert "ACPI: Rename ACPI_HOTPLUG_CPU to include 'present'"
+08f7407a9f04 mm: add thp anon pmd size mapping align control
+35c3d7ab3da1 ext4: default enable iomap for buffered IO and large folio
+3616bd3a5404 mm/dynamic_pool: clear PG_hugetlb when demote hugepages
+0232640040dc sched: QOS_SCHED_DYNAMIC_AFFINITY depend on FAIR_CGROUP_SCHED
+c6ce2becb895 arm64/cpufeature: Fix pseudo nmi identifier undeclaration complilation error
+d868d230ad78 jbd2: speed up jbd2_transaction_committed()
+e426a34235ec mm/swapfile: fix infinite loop in get_swap_pages after set memory.swapfile
+a7231c7a10e2 memcg: fix incorrect value of sysctl_memcg_swap_qos_stat
+1be5022507b5 mm: add control to allow specified high-order pages stored on PCP list
+449846913eb6 mm: huge_memory: add thp mapping align control
+13d017864df5 mm: huge_memory: add folio_get_unmapped_area()
+c64beef7e194 mm: filemap: make mTHP configurable for exec mapping
+f50c7b861a0d ext4: fallback to generic_perform_write once iov_iter_count <= PAGE_SIZE
+15d09f865dc4 iomap: export __iomap_write_{begin|end}
+46b79917a13e openeuler_defconfig: Enable CONFIG_ARCH_LLC_128_LINE_SIZE for Hisilicon platforms
+d71becfc03d8 timekeeping: Avoiding false sharing in field access of tk_core
+516aa7aff193 Makefile.oever: add OPENEULER_RELEASE for version.h
+743f71fcfab1 sched/fair: set burst to zero when set max to cpu.max
+46edfe6198d0 sched/fair: limit burst to zero when cfs bandwidth is toggled off
+50afa8757dea mm: prepare to support weighted interleaving mempolicy
+31f1bc0357d4 sched: smart_grid: silence complier error
+147c56dbfd29 sched: programmable: Allow set tag for pid 1.
+ab3141753341 mm: prepare more high-order pages to be stored on the per-cpu lists
+1dd6f0978655 tick/broadcast-hrtimer: Prevent the timer device on broadcast duty CPU from being disabled
+fb3e17c9fae8 openeuler_defconfig: update oedefconfig for the minimum set
+1c394c8bbac2 block: check io size before submit discard
+f7f64bb3c7b2 sched/fair: Optimize performance by inlining cpu_util_without() and cpu_util()
+9b4e35e7a534 cgroup/cpuset: fix general protection fault in update_cpumask
+44c29bcd6217 x86: update openeuler_defconfig for x86_64
+bb713c2a4a43 arm64: mmap: disable align larger anonymous mappings on THP boundaries
+799eb28f4624 config: enable COBFIG_ARCH_CUSTOM_NUMA_DISTANCE for arm64
+4ddbd45e0ef5 arm64/numa: Support node_reclaim_distance adjust for arch
+e593577e577c ipvlan: enable CONFIG_IPVLAN_L2E option in openeuler config
+225ec862f8d6 sched: disable sched_autogroup by default
+c5073cc5ee62 ext4: add mount option for buffered IO iomap path
+7f5cd470796e ext4: don't mark IOMAP_F_DIRTY for buffer write
+7f4075f0b7bb ext4: enable large folio for regular file with iomap buffered IO path
+83ee0e20fd9f filemap: support disable large folios on active inode
+c691783a086b ext4: partial enable iomap for regular file's buffered IO path
+2a158d544250 ext4: fall back to buffer_head path for defrag
+ed8d1152d661 ext4: writeback partial blocks before zeroing out range
+5721968224e0 ext4: implement zero_range iomap path
+f76167822af5 ext4: implement mmap iomap path
+7f6416dcd4a3 ext4: implement writeback iomap path
+72da0148f9fd ext4: implement buffered write iomap path
+a38e9381cf2b ext4: implement buffered read iomap path
+b5f3b274f287 ext4: add a new iomap aops for regular file's buffered IO path
+b72e790182a0 ext4: introduce seq counter for the extent status entry
+1d7d5132ba4d ext4: factor out ext4_map_create_blocks() to allocate new blocks
+5a526eb15037 ext4: use reserved metadata blocks when splitting extent on endio
+4f6e49d716fd ext4: make ext4_da_map_blocks() buffer_head unaware
+13add3f6d22c ext4: make ext4_insert_delayed_block() insert multi-blocks
+e4ebad2041a9 ext4: factor out check for whether a cluster is allocated
+0264e12c114e ext4: make ext4_da_reserve_space() reserve multi-clusters
+5504ddcf32b7 ext4: make ext4_es_insert_delayed_block() insert multi-blocks
+4d13ea0fe78f ext4: drop iblock parameter
+b4840d86c88c ext4: trim delalloc extent
+2f7cffed5a0a ext4: check the extent status again before inserting delalloc block
+45e81bf20892 ext4: factor out a common helper to query extent map
+35637c1e9ab4 iomap: do some small logical cleanup in buffered write
+4b28019a2ebd iomap: make iomap_write_end() return a boolean
+312665408688 iomap: use a new variable to handle the written bytes in iomap_write_iter()
+752b7bd520e7 iomap: don't increase i_size if it's not a write operation
+c33f9388bf0b iomap: drop the write failure handles when unsharing and zeroing
+73b346b3b490 xfs: convert delayed extents to unwritten when zeroing post eof blocks
+495ba356f64c xfs: make xfs_bmapi_convert_delalloc() to allocate the target offset
+20ed7ca38ae7 xfs: make the seq argument to xfs_bmapi_convert_delalloc() optional
+19b2f9804d63 xfs: match lock mode in xfs_buffered_write_iomap_begin()
+fc9f881e8692 arm64: update openeuler_defconfig for HVO enable
+cd162d358e53 arm64: mm: Re-enable OPTIMIZE_HUGETLB_VMEMMAP
+9f779dc0a09c arm64: mm: HVO: support BBM of vmemmap pgtable safely
+6d77f30d9705 arch: Add BPF_READAHEAD config options for supported architectures
+1119ec49ac4a mm, fs: Add BPF_READAHEAD build option for bpf readhead
+362dada9590f iommu/arm-smmu-v3: fix using uninitialized or unchecked symbol
+96072792a147 ipvlan: Fix warning while IPVLAN_L2E disabled
+2d200edd58e4 ima: Avoid blocking in RCU read-side critical section
+d68268437111 cgroup_writeback: fix deadlock in cgroup1_writeback
+500f783c0c96 cgroup_writeback: Revert "fix deadlock in cgroup1_writeback"
+9dc4db20b782 arm64: enable CONFIG_ARM64_MPAM in openeuler_defconfig
+edeba251b739 mm: filemap: try to enable THP for exec mapping
+4601082cdf4e arm64: add machine check safe sysctl interface
+b991780c836c arm64: introduce copy_mc_to_kernel() implementation
+45baa9146dc6 arm64: support copy_mc_[user]_highpage()
+b5bbf422452c mm/hwpoison: return -EFAULT when copy fail in copy_mc_[user]_highpage()
+9c72f69e011e arm64: add support for ARCH_HAS_COPY_MC
+bedfefa50dc6 Revert "arm64: add support for machine check error safe"
+241cedf0dfd9 Revert "arm64: add uaccess to machine check safe"
+4a451a345d40 Revert "mm/hwpoison: return -EFAULT when copy fail in copy_mc_[user]_highpage()"
+f1f0713c906c Revert "arm64: support copy_mc_[user]_highpage()"
+2a24d4f53689 Revert "arm64: introduce copy_mc_to_kernel() implementation"
+c701d68d947a Revert "arm64: add machine check safe sysctl interface"
+5d00f3106608 Revert "kasan: fix the compilation error for memcpy_mcs()"
+7b4348ab3ec2 locking/osq_lock: Avoid false sharing in optimistic_spin_node
+8e240f1cc83f configs: arm64: Enable CONFIG_DLM
+63959e339e32 KVM: arm64: vgic-its: use vgic_get_irq_kref() before vgic_put_irq()
+3f1e2f7315ac firmware: arm_sdei: Move sdei_cpuhp_up/down() before lockup_detector_online_cpu()
+6de6ddf64a1b Revert "KVM: arm64: Disable MPAM visibility by default, and handle traps"
+5331aacadeb3 fs/resctrl: Move rdtgroup_setup_default() out of init.text section
+bd3178be4de2 resctrl: fix undefined reference to lockdep_is_cpus_held()
+3817fee28138 openeuler_defconfig: Disable CONFIG_PREEMPT_DYNAMIC for x86
+94d321b72278 arm64: configs: Disable PROBE_EVENTS_BTF_ARGS
+45dbbb4822d9 x86: configs: Disable PROBE_EVENTS_BTF_ARGS
+e444184c596e x86: configs: Disable X86_KERNEL_IBT
+e1b25fb52020 x86: configs: Disable CRASH_HOTPLUG
+af879363ce88 mm/compaction: introduce NR_PAGE_ORDERS and MAX_PAGE_ORDER
+6e22c3b1bf8d configs: disable CONFIG_CMDLINE_FROM_BOOTLOADER CONFIG_INITRAMFS_PRESERVE_MTIME in 6.6
+aff7e67f97ad configs: arm64: Enable CONFIG_ACPI_AGDI and CONFIG_ACPI_FFH
+88b57612e76b arm64: configs: enable ARM64_CONTPTE
+a4e7e3c76a01 mm/dynamic_pool: Wrap some core functions with dpool prefix
+8ee84018a958 mm/dynamic_pool: disable irq for dynamic_pool lock
+8110c42f7fc1 mm/dynamic_pool: don't set subpool for page from dynamic pool
+9532dabee631 mm/dynamic_pool: skip unexpected migration
+fd855715f24e mm/mem_reliable: Fallback to dpool if reliable memory is not enough
+b6c0ec6ee49a mm/mem_reliable: Treat page from dhugetlb pool as unreliable page
+ba298ec9f280 mm/dynamic_pool: Stop alloc reliable page from dynamic pool
+5cc820c154b7 arm64: Enable hardware NMI for perf events NMI
+f7cea6febbbc irqchip/gic-v3: Fix a system stall when using pseudo NMI with CONFIG_ARM64_NMI closed
+80f03d729759 mm: userswap: page_remove_rmap() -> folio_remove_rmap_pte()
+c5a9c0d2c8d8 arm64/psci: Add undefined error message printing for psci_x_cpu_on
+c7fb8b90e95e config/arm64: Enable numa aware qspinlock by default
+2dfbfabfced8 locking/qspinlock: Add CNA support for ARM64 without pvspinlock
+cd08f4e0fd21 ext4: Validate inode pa before using preallocation blocks
+436ea31c2b1c iommu/arm-smmu-v3: Disable ECMDQ before reset
+0289343f1673 iommu/iova: avoid softlockup in fq_flush_timeout
+53c9bf913310 [OLK-6.6] iommu:kabi reserver space for struct iommu_ops
+7adf26d38f10 config: update Intel TPMI based driver configs to  openeuler_defconfig for x86
+f86931a4e2ef config: x86: Intel: enabled PMT SDSI TPMI configs
+7b857257bc0e [OLK-6.6] kabi:reserve space for msi expansion
+cc039c6fc1d5 kabi: reserve space for struct mfd_cell
+3f1242820d49 kabi: reserve space for struct irq_work
+0b84ef37d4f8 iommu/arm-smmu-v3: Enable iotlb_sync_map according to SMMU_IIDR
+66c3920d4a54 Revert "iommu/arm-smmu-v3: Add a SYNC command to avoid broken page table prefetch"
+ebd632ef81f7 drm/ttm: Add kabi reserve in ttm_tt.h
+515eb7674802 drm/ttm: Add kabi reserve in ttm_resource.h
+fd8d76a30e1f drm/ttm: Add kabi reserve in ttm_bo.h
+bd76c9a5a5c8 drm: Add kabi reserve in drm_gpu_scheduler.h
+ce5a594d2502 drm: Add kabi reserve in drm_syncobj.h
+9693c9088629 drm: Add kabi reserve in drm_plane.h
+f2b04e5baccd drm: Add kabi reserve in drm_modeset_lock.h
+6afd66f54897 drm: Add kabi reserve in drm_mode_config.h
+48f78a0eda45 sbitmap: Add kabi reserve
+f5dc81c42dc4 xarray: Reserve kabi for xa_state
+2678205ba8af delayacct: Reserve kabi for task_delay_info
+6a72dd059610 fs:/dcache.c: fix negative dentry flag warning in dentry_free
+a36ebbd69e58 openeuler_defconfig: Enable CONFIG_PCIEAER_CXL=y
+654c3b93f6de kabi: reserve space for struct clocksource
+c62b4b676683 kabi: reserve space for struct timer_list
+8199aa8b5de2 kabi: reserve space for struct ptp_clock_info
+6d47059d6823 kabi: reserve space for posix clock related structure
+5198aff39ac8 kabi: reserve space for hrtimer related structures
+976db620644d kabi: reserve space for kobject related structures
+96897153d32f iommu/arm-smmu-v3: Allow disabling ECMDQs at boot time
+22129ea1b367 iommu/arm-smmu-v3: Add support for less than one ECMDQ per core
+b7e008d14927 iommu/arm-smmu-v3: Add arm_smmu_ecmdq_issue_cmdlist() for non-shared ECMDQ
+f961b3f10036 iommu/arm-smmu-v3: Ensure that a set of associated commands are inserted in the same ECMDQ
+86b90dc581ce iommu/arm-smmu-v3: Add support for ECMDQ register mode
+77e4a31183b5 scsi: iscsi: kabi: KABI reservation for iscsi_transport
+fe5fb19283b8 scsi: reserve space for structures in scsi
+6d71f8edddd0 libnvdimm: reserve space for structures in libnvdimm
+a212906e188f ata: libata: reserve space for structures in libata
+fe6bacbab6d0 elevator: reserve space for structures in elevator
+770360b72875 kabi: reserve space for processor.h
+bc51014d194e kabi: reserve space for fb.h
+5960f2a64471 kabi: reserve space for efi.h
+cbc2a5fe8659 sched: migtate user interface from smart grid to sched bpf
+2ee1c4d8fd1e block: reserve kabi space for general block layer structures
+394f5bdc5977 openeuler_defconfig: enable CONFIG_ZONE_EXTMEM for arm64
+6097ddd1df0a mm: add ZONE_EXTMEM for future extension to avoid kabi broken
+9ef03de5a3fb sysfs: kabi: Reserve KABI slots for bin_attribute struct
+2ab7bb576eeb profs: kabi: Reserve KABI slots for proc_ops struct
+63101913bbd0 dax: kabi: Reserve KABI slots for dax_* struct
+4e766eabced4 fs: kabi: Reserve KABI slots for nameidata struct
+20d198ebd3e6 xattr: kabi: Reserve KABI slots for xattr_handler struct
+50dfec9dae20 kernfs: kabi: Reserve KABI slots for kernfs_* struct
+041dd646268f fanotify: kabi: Reserve KABI slots for fsnotify_* struct
+0f5f3aed7469 fscrypt: kabi: Reserve KABI slots for fscrypt_operations struct
+fd13c8ab9494 fs/dcache: kabi: KABI reservation for dentry
+0652d7bcaa46 nvme: kabi: KABI reservation for nvme_ctrl
+d552b45f5d01 quota: kabi: KABI reservation for quota
+a9d69eb5f7c9 fscache: reserve kabi for fscache structures
+0ce8f2331cda jbd2: kabi: KABI reservation for jbd2
+2b91b98ca9a6 block: kabi: KABI reservation for blk-cgroup
+d6be7bc118bc iov_iter: kabi: KABI reservation for iov_iter
+294654652797 fs: kabi: KABI reservation for vfs
+55ada3511a52 audit: kabi: Remove extra semicolons
+e79631e3b87c ipmi: kabi: KABI reservation for ipmi
+754a1feb7f9e mmc: kabi: KABI reservation for mmc
+b3a531e40157 mtd: kabi: KABI reservation for mtd
+9bc9a5c9abf4 tty: kabi: KABI reservation for tty
+c7cb82ce184a writeback: kabi: KABI reservation for writeback
+293c616d6dd2 sched/rt: Fix possible warn when push_rt_task
+c04a718e72a0 openeuler_defconfig: enable CONFIG_PAGE_CACHE_LIMIT
+501eb7acbe84 block: kabi: KABI reservation for iocontext
+9525c907b3a1 cred: kabi: KABI reservation for cred
+748c08a68d11 mm/memcontrol: fix out-of-bound access in mem_cgroup_sysctls_init
+25c96250d125 net/kabi: Reserve space for net structures
+818a68463c8d scsi: libsas: kabi: KABI reservation for libsas
+e7e80e029472 nvmet-fc: kabi: KABI reservation for nvme_fc_port_template
+35c73243eb71 config: update defconfig for PAGE_EJECT
+1b4b09f6aa62 mm: page_eject: Introuduce page ejection
+6eedb5f34daf mm/memory-failure: introduce soft_online_page
+be331c8840f3 mm/hwpoison: Export symbol soft_offline_page
+72822590af75 scsi: scsi_transport_fc: kabi: KABI reservation for scsi_transport_fc
+e323d6f7ddb4 scsi: iscsi: kabi: KABI reservation for scsi_transport_iscsi.h
+08cf71674e0a kabi: reserve space for arm64 cpufeature related structure
+57923d9bd7c1 kabi: reserve space for power management related structure
+b9acc59daf5a energy_model: Add kabi_reserve
+e2d451c48728 pm: pm.h: Add kabi_reserve
+d821610f70e9 pm: pm_domain.h: Add kabi_reserve
+594c8ec1c427 drm: drm_gem.h: Add kabi_reserve
+2ca47cd62ebb drm: drm_fourcc.h: Add kabi_reserve
+05efc5bc2edc drm: drm_file.h: Add kabi_reserve
+544aacc8da43 drm: drm_fb_helper.h: Add kabi_reserve
+3954a3538fab drm: drm_drv.h: Add kabi_reserve
+5252b34298ec drm: drm_device.h: Add kabi_reserve
+c838ee8e68de drm: drm_crtc.h: Add kabi_reserve
+d67d4ba70c21 drm: drm_connector.h: Add kabi_reserve
+1658eb12c6b6 drm: drm_client.h: Add kabi_reserve
+cfa43356aa89 drm: drm_atomic.h: Add kabi_reserve
+fb7ed16907c7 irqdomain: Add kabi_reserve in irqdomain
+ba8d62648ea1 irq_desc: Add kabi_reserve in irq_desc
+e92ed40cf832 irq: Add kabi_reserve in irq
+b6bc96f93438 interrupt: Add kabi_reserve in interrupt.h
+f6ed29bb7298 msi: Add kabi_reserve in msi.h
+1503adb46e7f kabi: reserve space for struct cpu_stop_work
+4124e2dc1570 KABI: reserve space for struct input_dev
+e70ff1e3ae31 openeuler_defconfig: set ZSWAP_ZPOOL_DEFAULT to ZSMALLOC
+4a32f3c2b281 kabi:dma:add kabi reserve for dma_map_ops structure
+ce3512fb5186 kabi: reserve space for workqueue subsystem related structure
+f2c92eb45d4b kabi: reserve space for struct ptp_clock
+0869b668dd66 crypto: kabi: Removed unnecessary KABI reservation
+3ee68ad705b6 kabi: reserve space for pci subsystem related structure
+67f3fa0d8705 kabi: reserve space for thread_info structure
+51ac79ee76d7 KABI: Reserve space for fwnode.h
+91b17e6524ff KABI: Reserve space for struct module
+098de5dc17a0 fork: Allocate a new task_struct_resvd object for fork task
+e349e6c032a4 KABI: Add reserve space for sched structures
+b6d4705af86e config: x86: Update openeuler_defconfig base on current source code
+43d29c345871 config: arm64: Update openeuler_defconfig base on current source code
+8751df9f79de kabi: reserve space for struct acpi_device and acpi_scan_handler
+3ced08425de0 cgroup/misc: support cgroup misc to control fd
+40770d83d628 sched/topology: Fix cpus hotplug deadlock in check_node_limit()
+15a647b628c6 net/kabi: reserve space for net related structures
+f149cf51e47b kabi: net: reserve space for net related structure
+6fc3b50669c0 soc: hisilicon: hisi_hbmdev: Fix compile error
+c830622c0ec9 vfs: reserve kabi space for vfs related structures
+e96be4a27f40 cryptd: kabi: Fixed boot panic
+723cc66127e1 filescgroup: add adapter for legacy and misc cgroup
+bba2cd0fbe6f filescgroup: rename filescontrol.c to legacy-filescontrol.c
+540f55d705d1 filescgroup: Add CONFIG_CGROUP_FILES at files_cgroup in files_struct
+3e20383b6390 filescgroup: remove files of dfl_cftypes.
+05d8562a3b4e bond: fix static scanning issue with bond_broadcast_arp_or_nd_table_header
+9aea61456fe4 tcp: fix static scanning issue with sysctl_local_port_allocation
+0a29262357c4 sched: remove __GENKSYMS__ used
+094e815dd6bf cgroup/misc: fix compiling waring
+b809fb63adcd kabi: reserve space for struct rate_sample
+13bf0e6d50bd ubifs: Queue up space reservation tasks if retrying many times
+ae15153a5e51 cgroup_bpf/kabi: reserve space for cgroup_bpf related structures
+5ac6ae936d1c memcg/kabi: reserve space for memcg related structures
+0a959e084b88 ima: kabi: KABI reservation for IMA
+16257e430641 crypto: kabi: KABI reservation for crypto
+432563bf1ca1 kabi: net: reserve space for net subsystem related structure
+6bab6f668d4f pciehp: fix a race between pciehp and removing operations by sysfs
+be413fc7aa56 mtd: kabi: Reserve KABI slots for mtd_device_xxx_register() related structures
+00dbf42ec9c4 pipe: kabi: Reserve KABI slots for pipe_inode_info structure
+8ca045923ae9 exportfs: kabi: Reserve KABI slots for export_operations structure
+c9c3c6a65afb cgroup/misc: reserve kabi for future misc development
+cbd277b915b9 cgroup/psi: reserve kabi for future psi development
+4187d63d3b3c namespace: kabi: reserve for future namespace development
+f0415cedf20b cgroup_writeback: fix deadlock in cgroup1_writeback
+219b647ac190 tracing: Reserve kabi fields
+85ff95abae6b kabi: reserve space for cpu cgroup and cpuset cgroup related structures
+eef897d107da fs:/dcache.c: fix negative dentry limit not complete problem
+5f2054175773 blk-mq: avoid housekeeping CPUs scheduling a worker on a non-housekeeping CPU
+6b6e3a2eac5f kabi: reserve space for bpf related structures
+5e51524e1cbc cgroup: kabi: reserve space for cgroup frame
+6be163169c91 block: remove precise_iostat
+4634ef554e1d mm/ksm: generalize ksm_process_profit
+b98dacffa09e kabi: Reserve syscall entries for kabi compatibility
+a481c529e7a7 tlb: reserve fields for struct mmu_gather
+f07a514b584a tcp: fix compilation issue when CONFIG_SYSCTL is disabled
+8514f433bdc2 drm/qxl: Fix missing free_irq
+eda57f1151eb arm_mpam: control memory bandwidth with hard limit flag
+cbb0a137e7d9 pci: do not save 'PCI_BRIDGE_CTL_BUS_RESET'
+87b693cf68bf PCI: check BIR before mapping MSI-X Table
+8eadf73f2eac sysrq: avoid concurrently info printing by 'sysrq-trigger'
+41030ce5e462 PCI: add a member in 'struct pci_bus' to record the original 'pci_ops'
+a0835a9e246a PCI/AER: increments pci bus reference count in aer-inject process
+5e6575785c24 ntp: Avoid undefined behaviour in second_overflow()
+f3ffd5033b3d PCI/sysfs: Take reference on device to be removed
+d94efc93d465 sched: programmable: Fix is_cpu_allowed build error
+e76dedf2e4cc smart_grid: introduce smart_grid cmdline
+3ed783c89579 smart_grid: cpufreq: introduce smart_grid cpufreq control
+f7c232d3e20a smart_grid: introduce smart_grid_strategy_ctrl sysctl
+983d45086f7e smart_grid: introduce /proc/pid/smart_grid_level
+abd2d73ab235 sched: introduce smart grid qos zone
+375e01e03070 config: enable CONFIG_QOS_SCHED_SMART_GRID by default
+1a553561230a sched: smart grid: init sched_grid_qos structure on QOS purpose
+6eb07f9925a9 sched: Introduce smart grid scheduling strategy for cfs
+154b971108a6 cgroup/misc: openeuler_defconfig open misc config by default
+9b74fe51dcc0 mm/oom_kill: fix NULL pointer dereference in memcg_print_bad_task()
+657e2204293d openeuler_defconfig: enable CONFIG_BPF_SCHED
+8a5068736f1d sched: programmable: Add hook in can_migrate_task()
+5cbe2342f2ac sched: programmable: Add hook in select_task_rq_fair()
+34239429b125 sched: programmable: Add user interface of task tag
+ab9dd88d2830 sched: programmable: Add user interface of task group tag
+a82fbc2607b0 sched: programmable: Add a tag for the task group
+342ea2f4d6aa sched: programmable: Add a tag for the task
+77b4f150f74e sched: programmable: Introduce bpf sched
+910043a704f6 kabi: net: reserve space for net sunrpc subsystem related structure
+2b20083ce988 kabi: net: reserve space for net rdma subsystem related structure
+bb2f65e5fd4b kabi: net: reserve space for net netfilter subsystem related structure
+550374c209a8 kabi: net: reserve space for net can subsystem related structure
+38419a85a874 kabi: net: reserve space for net bpf subsystem related structure
+5d35419049ac kabi: net: reserve space for net base subsystem related structure
+b0760cbbff9f openeuler_defconfig: Disable new HW_RANDOM support for arm64
+e41e205926ae openeuler_defconfig: set CONFIG_NODES_SHIFT to 8 for both x86_64/ARM64
+1369050842c0 x86/Kconfig: allow NODES_SHIFT to be set on MAXSMP
+dad36c414d8f ubi: fix slab-out-of-bounds in ubi_eba_get_ldesc+0xfb/0x130
+04f870184f6b audit: kabi: KABI reservation for audit
+015f39e7337f hfs: fix null-ptr-deref in hfs_find_init()
+1981f26b7189 net: config: enable network config
+af4375846a80 bpf, sockmap: Add sk_rmem_alloc check for sockmap
+16cada857de6 bpf: Add new bpf helper to get SO_ORIGINAL_DST/REPLY_SRC
+e62b4a1c5593 bpf: Add bpf_get_sockops_uid_gid helper function
+e14009474396 net: core: Add a GID field to struct sock.
+903688555c8a mm/dynamic_pool: enable CONFIG_DYNAMIC_POOL on x86_64 and arm64 by default
+c7a4d1087921 mm/dynamic_pool: add Document for dynamic hugetlb feature
+6e395bb94a89 mm/dynamic_pool: compatible with memory hwpoison
+cf082a0e7d7c mm/dynamic_pool: compatible with HugeTLB Vmemmap
+93b77bfae066 mm/dynamic_pool: compatible with HugeTLB dissolve
+35e812f6fd13 mm/dynamic_pool: disable THP for task attached with dpool
+cf98ffbc116b mm/dynamic_pool: fill dpool with pagelist
+643880149aca mm/dynamic_pool: add tracepoints for dpool
+8ce9d44df8ec mm/dynamic_pool: support HugeTLB page allocation from dpool
+d5ea6f5f46c3 mm/dynamic_pool: check resv for HugeTLB allocation from dpool
+94095df44651 mm/dynamic_pool: speed up allocation by percpu pages pool
+2ae116c3257d mm/dynamic_pool: support page allocation from dpool
+c97d622af951 mm/dynamic_pool: prevent task attach to another dpool
+78612d58a48e mm/dynamic_pool: call mem_cgroup_force_empty before restore pool
+63343bed9703 mm/dynamic_pool: migrate used pages before promote to huge page
+eb315a236c90 mm/dynamic_pool: support to flow pages between 2M and 4K pages pool
+fa6dcb77ec28 mm/dynamic_pool: support to flow pages between 1G and 2M pages pool
+4e5c0affc5fe mm/dynamic_pool: add restore_pool ops to reclaim memory and restore hugepages
+6f1e0f63309a mm/dynamic_pool: add interface to configure the count of hugepages
+4bd64dfd0603 mm/dynamic_pool: fill dpool with HugeTLB 1G pages
+11cb2f9ff7cd mm/dynamic_pool: create dpool by dhugetlb.nr_pages interface
+c4b558d5ad7e mm/dynamic_pool: introduce PG_pool to mark pages allocated from dpool
+aeb5fd3e5a79 mm/dynamic_pool: introduce PG_dpool to mark free pages in dpool
+8822f3476ada mm/dynamic_pool: introduce per-memcg memory pool
+3e8bcb363b3b mm/memcg: introduce memcg_has_children to check memcg
+abe1a6240942 mm/memcg: introduce mem_cgroup_scan_cgroups to scan all memcgs
+eef0dce28b59 dt-bindings/irqchip/mbigen: add example of MBIGEN generate SPIs
+4f8d22b1b1d4 irqchip/mbigen: add support for a MBIGEN generating SPIs
+117e4eb64dcd irqchip/mbigen: rename register marcros
+f04c0f3eb9b4 make OPTIMIZE_INLINING config editable
+56cf5545eddd Revert "compiler: remove CONFIG_OPTIMIZE_INLINING entirely"
+69ddcb21328b drivers: hooks: add bonding driver vendor hooks
+904ff472ef09 add config about writing mounted devices in openeuler_defconfig
+092b90d27efe block: Show info about opening a lower device for write while upper-layers mounted
+d96acf3852fa block: Add config option to show info about opening a mounted device for write
+bf7792202c89 block: Add config option to detect writing to part0 while partitions mounted
+108aa35d481d block: Expand the meaning of bdev_allow_write_mounted
+06d779b82262 block: Record writing and mounting regardless of whether bdev_allow_write_mounted is set
+be81bea16864 kabi: mm: add kabi reserve for mm structure
+36f2fd0d1001 config: enable MEMORY_RELIABLE by default
+3960b2e92c71 mm: mem_reliable: Show debug info about memory reliable if oom occurs
+425771499c07 mm: mem_reliable: Introduce proc interface to disable memory reliable features
+8fc2546f8508 proc: mem_reliable: Count reliable memory usage of reliable tasks
+cd1a72f57751 mm: mem_reliable: Introduce fallback mechanism for memory reliable
+200321e8a69e mm: mem_reliable: Add limiting the usage of reliable memory
+e1767ef2184b mm: mem_reliable: Show reliable meminfo
+7cce6955521c mm: mem_reliable: Count reliable shmem usage
+e57990640118 mm: mem_reliable: Count reliable page cache usage
+8b52f97ede12 mm: mem_reliable: Add cmdline reliable_debug to enable separate feature
+e2cbfa0f1c9e mm/hugetlb: Allocate non-mirrored memory by default
+64018b291c1f mm/memblock: Introduce ability to alloc memory from specify memory region
+63f118f35263 mm: mem_reliable: Add memory reliable support during hugepaged collapse
+005ccde64e37 mm: mem_reliable: Alloc pagecache from reliable region
+5b97d5485d7a shmem: mem_reliable: Alloc shmem from reliable region
+7829f27d03db mm: mem_reliable: Alloc task memory from reliable region
+e0fb8bd67d0a mm: mem_reliable: Introduce memory reliable
+0277fdb274a1 efi: Disable mirror feature during crashkernel
+a176dc6b6116 proc: introduce proc_hide_ents to hide proc files
+5e3e94b1477c arm64: Add non nmi ipi backtrace support
+c36bfe97a252 sched/psi: enable PSI_CGROUP_V1 and PSI_FINE_GRAINED in openeuler_defconfig
+654944510822 sched/psi: add cpu fine grained stall tracking in pressure.stat
+25d00f6853c3 sched/psi: add more memory fine grained stall tracking in pressure.stat
+4a69b56540f4 sched/psi: Introduce pressure.stat in psi
+0df60cce4330 sched/psi: Introduce avgs and total calculation for cgroup reclaim
+a65983d90bfb sched/psi: Introduce fine grained stall time collect for cgroup reclaim
+5abc6f881749 openeuler_defconfig: enable iocost in openeuler_defconfig for x86 and arm64
+d5dfd6c9bfb6 cgroup: Support iocost for cgroup v1
+28a4c35dcaa9 sched/core: Change depends of SCHED_CORE
+c2dc3a133de6 kabi: Reserve space for perf subsystem related structures
+84be6cefea7b xfs: update the last_sync_lsn with ctx start lsn
+869921da6eaa fs/dirty_pages: dump the number of dirty pages for each inode
+2ef3a0188c83 arm64: kfence: scale sample_interval to support early init for kfence.
+f554c0c84920 kfence: Add a module parameter to adjust kfence objects
+f063f4956e91 selftests/bpf: Update the demo file_read_pattern to run on libbpf 1.0+
+6ff662c16b47 VFS: Rolling Back the fmode macro definition and structure members
+9c9387a5464a selftests/bpf: add demo for file read pattern detection
+cb89a5fd82fb ext4: add trace for the read and release of regular file
+3aefeb06ee55 xfs: add trace for read and release of regular file
+7f540b146f5c fs: add helper fs_file_read_do_trace()
+e127275c9aa7 vfs: add bare tracepoints for vfs read and release
+070f866a12fc readahead: introduce FMODE_CTL_WILLNEED to read first 2MB of file
+9f154c6a831a config: enable memcg swap qos for x86_64 and arm64 by default
+2ba9c9b9104b mm: swap_slots: add per-type slot cache
+c08dff4db9ac mm/swapfile: introduce per-memcg swapfile control
+a095a940f784 memcg: add restrict to swap to cgroup1
+92a0eb9bde6c memcg: introduce per-memcg swapin interface
+65b18684d289 memcg: introduce memcg swap qos feature
+74b93d078312 memcg: make sysctl registration more extensible
+67f2ad13423a memcg: add page type to memory.reclaim interface
+510a62c722ec block: support to account io_ticks precisely
+cf61995319c1 fs/dcache.c: avoid panic while lockref of dentry overflow
+698c20e25d7b scsi: fix use-after-free problem in scsi_remove_target
+62a19d6ce909 ext4: check magic even the extent block bh is verified
+be5621981b98 ext4: avoid recheck extent for EXT4_EX_FORCE_CACHE
+ccd366f0d011 pipe: Fix endless sleep problem due to the out-of-order
+8f9f9fbeaf59 cgroup: Export cgroup.stat from cgroupv2 to cgroupv1
+3dfdd2f9d0db sched/psi: introduce tracepoints for psi_memstall_{enter, leave}
+5516338c2c0b sched/psi: update psi irqtime when the irq delta is nozero
+2dfc29e742a0 sched/psi: Export cgroup psi from cgroupv2 to cgroupv1
+b4d7cd975d6c xfs: longest free extent no need consider postalloc
+8c6e9756375d xfs: fix xfs shutdown since we reserve more blocks in agfl fixup
+711df5894d51 xfs: set minleft correctly for randomly sparse inode allocations
+7bf88fb5467e xfs: account extra freespace btree splits for multiple allocations
+196315b98d15 openeuler_defconfig: enable erofs ondemand for x86 and arm64
+9f5c1700be38 Add new config 'CONFIG_EXT4_ERROR_REPORT' to control ext3/4 error reporting
+eb7a43c7b396 ext4: report error to userspace by netlink
+3834a60338af openeuler_defconfig: enable CONFIG_VENDOR_HOOKS for x86 and arm64
+3f5f2ecd7882 vendor_hooks: make android vendor hooks feature generic.
+70ac77a3dd5b jffs2: reset pino_nlink to 0 when inode creation failed
+8283084ac4f1 jffs2: handle INO_STATE_CLEARING in jffs2_do_read_inode()
+886bbf01f0ab kernel: add OPENEULER_VERSION_CODE to version.h
+9adc7b1ed560 scsi: sd: unregister device if device_add_disk() failed in sd_probe()
+8b1b5ba4b3ac ubi: block: fix memleak in ubiblock_create()
+95019500e821 kaslr: enable CONFIG_SKIP_KASLR_MEM_RANGE in openeuler defconfig
+426e9a5104a0 x86/boot: add x86 nokaslr memory regions
+9bac1dbc97a6 efi/libstub: add arm64 nokaslr memory regions
+68684c9c9347 efi/libstub: arm64: Fix KASLR and memmap= collision
+26ab8bd8ee8b efi/libstub: arm64: support strchr function for EFI stub
+9fb4f2545236 efi/libstub: add arm64 kaslr memory region avoid support
+f1130afb7c07 openeuler_defconfig: enable HUGETLB_ALLOC_LIMIT
+0ef48d1344f0 hugetlb: Add huge page allocation limit
+1596fa8d6b86 livepatch/core: Fix miss disable ro for MOD_RO_AFTER_INIT memory
+30c97ad161dd jffs2: move jffs2_init_inode_info() just after allocating inode
+de66a9e3308e config: Enable CONFIG_QOS_SCHED_MULTILEVEL
+0b620bf6de24 sched/fair: Introduce multiple qos level
+635990808b0e config: Enable CONFIG_NUMA_AWARE_SPINLOCKS on x86
+052fe3c49f46 locking/qspinlock: Disable CNA by default
+609fe7843855 powerpc: Fix ppc32 build
+3ab5dfcdf96c config: Disable CONFIG_COMPAT_BINFMT_ELF as default
+38fabd54d416 arm64: Fix compilation error with ILP32 support
+a6ed539bbbd1 Revert "Kconfig: regularize selection of CONFIG_BINFMT_ELF"
+a62d532da0b5 sched/fair: Add cmdline nosmtexpell
+cfcea7ff5574 sched/fair: Introduce QOS_SMT_EXPELL priority reversion mechanism
+11637430f21e sched/fair: Start tracking qos_offline tasks count in cfs_rq
+c1f78687ab51 config: Enable CONFIG_QOS_SCHED_SMT_EXPELLER
+c52c17a85f1f sched: Add tracepoint for qos smt expeller
+8219143bcf20 sched: Add statistics for qos smt expeller
+ceea34dd528c sched: Implement the function of qos smt expeller
+d4614d07adbc sched: Introduce qos smt expeller for co-location
+c31dcf6c5ab4 tcp_comp: implement tcp compression
+c54082777a60 ARM: spectre-v2: turn off the mitigation via boot cmdline param
+65db98422577 config: enable CONFIG_CLEAR_USER_WORKAROUND by default
+d62a520304e8 lib/clear_user: ensure loop in __arch_clear_user cache-aligned v2
+ebc3ce2cddd1 arm64: Request resources for reserved memory via memmap
+26610f188039 arm64: Add support for memmap kernel parameters
+028727183196 scsi_lib: disable fair tag sharing by default if total tags is less than 128
+87b42a15c4a7 scsi: core: make fair tag sharing configurable via sysfs
+9b569e2bb7d1 blk-mq: add apis to disable fair tag sharing
+e7fa948530a5 openeuler_defconfig: enable CPU inspect for arm64 by default
+133e66ca214b cpuinspect: add ATF inspector
+d91c6db8ca89 cpuinspect: add CPU-inspect infrastructure
+6863557ab2a1 config: enable CONFIG_SCHED_STEAL by default
+e858b9ce1439 sched/fair: introduce SCHED_STEAL
+6163a0d19b1c disable stealing by default
+beb43b9e2640 mm: Add sysctl to clear free list pages
+8a145b73c2eb timer_list: avoid other cpu soft lockup when printing timer list
+0d0f7abdeea5 nbd: get config_lock before sock_shutdown
+12f136b2134d cpufreq: CPPC: Keep the target core awake when reading its cpufreq rate
+789ca6a6076b arm64: cpufeature: Export cpu_has_amu_feat()
+9354d855a7a0 memcg: enable CONFIG_MEMCG_OOM_PRIORITY by default
+44391f3171b0 memcg: Add sysctl memcg_qos_enable
+be8d95530886 memcg: support priority for oom
+7ef10071d73d enable CONFIG_CGROUP_FILES in openeuler_defconfig for x86 and arm64
+9865a2600072 cgroup/files: support boot parameter to control if disable files cgroup
+246aab4dbbc7 fs/filescontrol: add a switch to enable / disable accounting of open fds
+604f2bd613a6 xfs: shutdown xfs once inode double free
+b7b31a7983e1 xfs: shutdown to ensure submits buffers on LSN boundaries
+cee839351db9 openeuler_defconfig: enable CONFIG_UNICODE for x86 and arm64
+94349af34627 xfs: atomic drop extent entries when inactiving attr
+295783fe564a xfs: factor out __xfs_da3_node_read()
+7272c856e3b1 xfs: force shutdown xfs when xfs_attr_inactive fails
+880e928489d9 iommu/arm-smmu-v3: Add a SYNC command to avoid broken page table prefetch
+8e3b67dfd05d config: disable config ARM64_BOOTPARAM_HOTPLUG_CPU0 by default
+2f465989e7cc arm64: Add config switch and kernel parameter for CPU0 hotplug
+7d1031b36ebd mm: support pagecache limit
+621647ce254f mm: support periodical memory reclaim
+728c9fa3ea29 mtd: Add several functions to the fail_function list
+5d3ebc0f79bb ubi: Reserve sufficient buffer length for the input mask
+73c8f6918143 ubi: Add six fault injection type for testing
+0ae569336214 ubi: Split io_failures into write_failure and erase_failure
+98623d6731d1 ubi: Use the fault injection framework to enhance the fault injection capability
+c6d0131fec06 config: enable CONFIG_QOS_SCHED_DYNAMIC_AFFINITY by default
+b9687ac2b0a8 sched: Add cmdline for dynamic affinity
+c3ade2217d7e sched: Add statistics for scheduler dynamic affinity
+cc1db38fc1ed sched: Adjust cpu allowed in load balance dynamicly
+2e1dfc02d115 sched: Adjust wakeup cpu range according CPU util dynamicly
+21dac1062b2f cpuset: Introduce new interface for scheduler dynamic affinity
+890af1b1e1d5 sched: Introduce dynamic affinity for cfs scheduler
+0088ad14c6c1 blk-throttle: enable hierarchical throttle in cgroup v1
+8bafb5eac5a6 memcg: support ksm merge any mode per cgroup
+4a57426e8750 cgroup: disable kernel memory accounting for all memory cgroups by default
+9478af9bfe82 livepatch/powerpc: Add arch_klp_module_check_calltrace
+7213e5d703b5 livepatch/powerpc: Support breakpoint exception optimization
+2ea69fe781bf livepatch/ppc64: Sample testcase fix ppc64
+eabc33c6f2c9 livepatch/ppc64: Implement livepatch without ftrace for ppc64be
+e3350aa00748 livepatch: Bypass dead thread when check calltrace
+7a3d8e41befd livepatch/arm: Add arch_klp_module_check_calltrace
+38a4efc6f3d3 livepatch/arm64: Add arch_klp_module_check_calltrace
+8be16db5dd74 livepatch/x86: Add arch_klp_module_check_calltrace
+29f85d3cff2d livepatch: Add klp_module_delete_safety_check
+0bd2cb425f1e livepatch/arm: Support breakpoint exception optimization
+c7aeab6c0bdf livepatch/arm64: Support breakpoint exception optimization
+d200f4027ce6 livepatch: Add arch_klp_init
+305de7354f6a livepatch/x86: Support breakpoint exception optimization
+470628a71698 livepatch: Use breakpoint exception to optimize enabling livepatch
+c9c03469b4bc livepatch/ppc32: Support livepatch without ftrace
+5bec4b7d476f livepatch/arm: Support livepatch without ftrace
+eb9726c1a4d1 livepatch/core: Add support for arm for klp relocation
+336b55b54151 arm/module: Use plt section indices for relocations
+4d534e945bff livepatch: Enable livepatch configs in openeuler_defconfig
+c8783f92771c livepatch/core: Revert module_enable_ro and module_disable_ro
+8c7d888bedbc livepatch/arm64: Support livepatch without ftrace
+4fe95df15c61 livepatch/core: Avoid conflict with static {call,key}
+e158c80323fe livepatch: Fix patching functions which have static_call
+a0c9db1e6e31 livepatch: Fix crash when access the global variable in hook
+315bed1823ca livepatch/core: Support jump_label
+c001741b20b8 livepatch: samples: Adapt livepatch-sample for solution without ftrace
+a21b898d25ab livepatch/core: Support load and unload hooks
+e7d9e2d7ae45 livepatch/core: Restrict livepatch patched/unpatched when plant kprobe
+4bda5ebfc218 livepatch/core: Disable support for replacing
+583e6e55fb6a livepatch/x86: Support livepatch without ftrace
+b0d1bf275bad Revert "x86/insn: Make insn_complete() static"
+601dd19ce894 livepatch/core: Reuse common codes in the solution without ftrace
+f45d5a1a4b36 livepatch/core: Allow implementation without ftrace
+d62e6d48028c cgroup: Return ERSCH when add Z process into task
+53e871a365e4 cgroup: wait for cgroup destruction to complete when umount
+ed7685668a66 config: enable CONFIG_MEMCG_MEMFS_INFO by default
+06a4c9b14d86 mm/memcg_memfs_info: show files that having pages charged in mem_cgroup
+92aa2e2c7d73 fs: move {lock, unlock}_mount_hash to fs/mount.h
+acdc6399306d arm32: kaslr: Fix clock_gettime and gettimeofday performance degradation when configure CONFIG_RANDOMIZE_BASE
+8c1905abee3a arm32: kaslr: Fix the bug of symbols relocation
+d29736d398ca arm32: kaslr: print kaslr offset when kernel panic
+365a456a9f14 arm32: kaslr: pop visibility when compile decompress boot code as we need relocate BSS by GOT.
+3fa7cb6e31b8 arm32: kaslr: When boot with vxboot, we must adjust dtb address before kaslr_early_init, and store dtb address after init.
+d2d4cf910e4b openeuler_defconfig: enable CONFIG_CGROUP_V1_WRITEBACK in openeuler_defconfig for x86 and arm64
+cf4973d8f67c cgroup: support cgroup writeback on cgroupv1
+b4f5f93b5b90 cgroup: factor out __cgroup_get_from_id() for cgroup v1
+edd04dc21846 timekeeping: Make CLOCKSOURCE_VALIDATE_LAST_CYCLE configurable
+bd9289c51b19 ARM: LPAE: Use phys_addr_t instead of unsigned long in outercache hooks
+34a99d8f4aa4 xfs: fix warning in xfs_vm_writepages()
+217c92fb92fc xfs: fix hung when transaction commit fail in xfs_inactive_ifree
+dc35b9cefdb8 xfs: fix dead loop when do mount with IO fault injection
+a52e0157837e ascend: export interfaces required by ascend drivers
+d1dda26f9faf powerpc/fsl_booke/kaslr: Fix preserved memory size for int-vectors issue
+9a2d4673420e powerpc/fsl_booke/kaslr: Provide correct r5 value for relocated kernel
+fcd64d5a2753 tools: add sample sockmap code for redis
+b909e62a353d net: add local_skb parameter to identify local tcp connection
+0247fb8432c4 net: let sockops can use bpf_get_current_comm()
+a2d8c7a81db9 config: enable CONFIG_MEMCG_V1_RECLAIM and CONFIG_CGROUP_V1_KILL
+67857630c7db memcg: introduce per-memcg reclaim interface
+d7f59c61a85f memcg: export high_async_ratio to userland
+e415dc3b9e65 memcg: enable memcg async reclaim
+a4b08cbb11a4 memcg: Export memory.events{local} from cgroupv2 to cgroupv1
+52dd2cea64f2 memcg: Export memcg.{min/low/high} from cgroupv2 to cgroupv1
+806f89cad180 cgroup: Export cgroup.kill from cgroupv2 to cgroupv1
+72974c6c8455 soc: hisilicon: hisi_hbmdev: Add hbm acls repair and query methods
+c194744f55d8 soc: hbmcache: Add support for online and offline the hbm cache
+7df29c8edb8e soc: hisilicon: hisi_hbmdev: Provide extra memory topology information
+f0f46a61618b ACPI: memhotplug: export the state of each hotplug device
+45abf35929be soc: hisilicon: hisi_hbmdev: Add power domain control methods
+e7355ce12221 ACPI: OSL: Export the symbol of acpi_hotplug_schedule
+2688cc6e6c09 xfs: fix dir3 block read verify fail during log recover
+9e45cbd2da5e xfs: keep growfs sb log item active until ail flush success
+79b4e61657c6 xfs: fix mounting failed caused by sequencing problem in the log records
+6fb62b3ffacb xfs: fix the problem of mount failure caused by not refreshing mp->m_sb
+fcf53ace7925 sched: Enable qos scheduler config
+a3c9f2da0a35 sched: Introduce handle priority reversion mechanism
+1fe7493da37c sched: Support kill boost for offline task
+926b9b0cd97e sched: Throttle qos cfs_rq when current cpu is running online task
+1621f4654db7 sched: Introduce qos scheduler for co-location
+013a3caa8ae0 xfs: xfs_trans_cancel() path must check for log shutdown
+c8b8ee1c9702 xfs: don't verify agf length when log recovery
+54b6bf14a1a2 xfs: fix a UAF in xfs_iflush_abort_clean
+50fab7212286 xfs: fix a UAF when inode item push
+945d1ffac2b5 mm/userswap: openeuler_defconfig: enable userswap
+8f8d9fe693ab mm/userswap: provide cpu info in userfault msg
+0214feb8f616 mm/userswap: introduce UFFDIO_COPY_MODE_DIRECT_MAP
+b54b55c3305c mm/userswap: support userswap via userfaultfd
+3ef2eace071d mm/userswap: introduce MREMAP_USWAP_SET_PTE
+af2100e24d47 mm/userswap: add enable_userswap boot option
+ec6250211515 mm/userswap: add VM_USWAP and SWP_USERSWAP_ENTRY
+dbbaee11180f kabi: add kABI reference checking tool
+5bce97755607 kabi: add a tool to generate the kabi reference relationship
+431e18b91e18 kabi: add script tools to check kabi symbol
+952cadd11ef3 kabi: deduplication friendly structs
+550f14a69187 kabi: Generalize naming of kabi helper macros
+37d58b94a47d openeuler_defconfig: Enable CONFIG_KABI_RESERVE for x86 and arm64
+ad4f18c98c88 KABI: Add CONFIG_KABI_RESERVE to control KABI padding reserve
+8250bdf840e5 kabi: enables more stringent kabi checks
+b972003f56ff kabi: add KABI_SIZE_ALIGN_CHECKS for more stringent kabi checks
+b724875fcf46 kabi: add kabi helper macros
+f021085e7c26 config: Open CONFIG_AARCH32_EL0 and keep CONFIG_ARM64_ILP32 closed
+16ccb0140395 kasan: fix the compilation error for memcpy_mcs()
+be898f9adf3d arm64: arch_timer: disable CONFIG_ARM_ARCH_TIMER_WORKAROUND_IN_USERSPACE
+371d3f569b16 vdso: do cntvct workaround in the VDSO
+381c02a7260e arm64: arch_timer: Disable CNTVCT_EL0 trap if workaround is enabled
+d50984f0fe61 ARM: Add unwinding annotations to __loop.*delay functions
+777e017ff7c9 arm64: errata: enable HISILICON_ERRATUM_HIP08_RU_PREFETCH
+7f6a449ab79a arm64: errata: add option to disable cache readunique prefetch on HIP08
+fafd6b478a20 arm64: add machine check safe sysctl interface
+c478eeb8692d arm64: introduce copy_mc_to_kernel() implementation
+9e7e36876260 arm64: support copy_mc_[user]_highpage()
+681be0689526 mm/hwpoison: return -EFAULT when copy fail in copy_mc_[user]_highpage()
+1a1eddb97e28 arm64: add uaccess to machine check safe
+975e216e36aa arm64: add support for machine check error safe
+59feaaa04e92 uaccess: add generic fallback version of copy_mc_to_user()
+21f0c85e2995 arm64: kernel: disable CNP on LINXICORE9100
+513b49cadd13 ipvlan: Introduce local xmit queue for l2e mode
+53f51b3cd1e4 ipvlan: Introduce l2e mode
+2dfa9f6ad940 arm64: kexec: only clear EOI for SDEI in NMI context
+dab3bdb9cab0 stop_machine: mask sdei before running the callback
+67d9ff039acc openeuler_defconfig: Enable SDEI Watchdog
+9c2c933d3e9a kprobes/arm64: Blacklist sdei watchdog callback functions
+1509d06c9c41 init: only move down lockup_detector_init() when sdei_watchdog is enabled
+cac525db2b93 sdei_watchdog: avoid possible false hardlockup
+7fc503364616 sdei_watchdog: set secure timer period base on 'watchdog_thresh'
+490288e8343f sdei_watchdog: clear EOI of the secure timer before kdump
+06f3c8d59324 watchdog: add nmi_watchdog support for arm64 based on SDEI
+078428464b38 lockup_detector: init lockup detector after all the init_calls
+2b61c8803b5a firmware: arm_sdei: make 'sdei_api_event_disable/enable' public
+394a8507f855 firmware: arm_sdei: add interrupt binding api
+e1c1b4edc90f exec: Remove redundant check in do_open_execat/uselib
+f997bbf6be29 arm64: openeuler_defconfig: update for new feature
+772f90da6eb8 x86: openeuler_defconfig: update from new feature
+f3de89fc28ba fs/dcache.c: avoid softlock since too many negative dentry
+208a72041292 tcp/dccp: Add another way to allocate local ports in connect()
+d336e0ed79c2 keys: Allow automatic module signature with SM3
+983fdfebb145 arm64: fix image size inflation with CONFIG_COMPAT_TASK_SIZE
+880fd21c0a46 arm64: set 32-bit compatible TASK_SIZE_MAX to fix U32 libc_write_01 error
+a1bf0bff2644 arm64: replace is_compat_task() with is_ilp32_compat_task() in TASK_SIZE_MAX
+15202ed16e44 arm64: fix address limit problem with TASK_SIZE_MAX
+2d3209d19a43 ilp32: fix compile problem when ARM64_ILP32 and UBSAN are both enabled
+8c1436bd1150 arm64: fix abi change caused by ILP32
+4636f35f33d9 arm64: fix AUDIT_ARCH_AARCH64ILP32 bug on audit subsystem
+b56be86bcf51 ilp32: skip ARM erratum 1418040 for ilp32 application
+36199d416c6c ilp32: avoid clearing upper 32 bits of syscall return value for ilp32
+dc74dbfd414f arm64: secomp: fix the secure computing mode 1 syscall check for ilp32
+b842deff1d65 hugetlbfs: avoid overflow in hugetlbfs_fallocate
+5a1a1c78b0b2 io_uring: fix soft lockup in io_submit_sqes()
+8fadc8fdb73b checkpatch: Update check of link tags
+a2d4040495cc dm ioctl: add DMINFO() to track dm device create/remove
+4d88af8133c4 config: add initial openeuler_defconfig for x86
+3c70ec8dbed1 config: add initial openeuler_defconfig for arm64
+63494f12b511 kconfig: Add script to check & update openeuler_defconfig

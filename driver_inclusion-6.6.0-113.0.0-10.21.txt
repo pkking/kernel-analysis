@@ -1,0 +1,553 @@
+6f4aaaeb81b4 net/hinic3: Modify driver version
+5c3fa20b284f !18414 Fix add define COMPAT_ELF_HWCAP3
+6b996c231e79 Fix add define COMPAT_ELF_HWCAP3
+63843594563e !18336  soc cache: support L3 cache lock in framework
+aa9399126e8e soc cache: L3 cache lockdown support for HiSilicon SoC
+c4e09ac64bc7 soc cache: support L3 cache lock in framework
+afe28d9ba18a Documentation: hisi-pmu: Add introduction to HiSilicon V3 PMU
+6454909df1da Documentation: hisi-pmu: Fix of minor format error
+d0123b5dda0a drivers/perf: hisi: Add support for L3C PMU v3
+3e72574a1e3f Revert "drivers/perf: hisi: Add support for L3C PMU v3"
+50ac14ba9291 Revert "Documentation: hisi-pmu: Fix of minor format error"
+c3d4f148bab5 Revert "Documentation: hisi-pmu: Add introduction to HiSilicon V3 PMU"
+4bef88bf6eec soc: hisilicon: kunpeng_hccs: Fix incorrect log information
+d2d1851235f2 openeuler_defconfig: Add CONFIG_HISILICON_ERRATUM_162100803
+36fc586982d7 irqchip/gicv3-its: Add workaround for HIP09/HIP10/HIP10C/HIP12 erratum 162100803/162200807/162400807/165010802
+2bcc39f19722 Revert "crypto: hisilicon/sec2 - fix memory use-after-free issue"
+fec332c0683a Revert "crypto: hisilicon/sec2 - fix for gcm spec check"
+c31aa397222b Revert "crypto: hisilicon - implement full backlog support for sec"
+95b929f3c450 Documentation: hisi-pmu: Add introduction to HiSilicon V3 PMU
+15d5a1acb316 Documentation: hisi-pmu: Fix of minor format error
+78684f415d8d drivers/perf: hisi: Add support for L3C PMU v3
+a0ac3469579f hisi_acc_vfio_pci: update device driver status
+504606781132 migration: resolve duplicate migration states
+26fb2ec495b5 migration: fix VF reset timeout issue
+ba6ddf1d5911 migration: bugfix live migration function without VF device driver
+b774eda8e9ac !17609 cpufreq: Exit governor when failed to start old governor
+912d261654d6 !17800  gic: increase the arch_timer
+f0f9be237c22 gic: increase the arch_timer priority to avoid hardlockup
+4560d12761ae ROH: Add crc_err_cnt and retry_cnt mib statistics
+9788edfba473 RDMA/hns: Fix bond not cleared when the configuration becomes invalid
+efd9f2ac5415 !17737 soc cache: Fix incorrect error path of ioctl
+608277cf9fc2 arm64: perf: Add support for HIP12 hw metric
+56e1767fa109 iBMA: Fix veth soft lockup by adding DMA-pre-readl sync
+10cbc1bc29bc soc cache: Fix incorrect error path of ioctl
+54706fe41c59 soc cache: Fix incorrect size validation
+ea6777a90d70 soc cache: Enforce maintain type check
+efc1ef3222b0 cpufreq: Hold cpufreq_driver_lock when assigning cpufreq_driver->set_boost
+5c5c2aac07c1 cpufreq: CPPC: Remove forward declaration of hisi_cppc_cpufreq_get_rate()
+d7c560f56e52 cpufreq: cppc: Fix invalid return value in hisi_cppc_cpufreq_get_rate()
+d6b5247028cf !17510 PM / devfreq: Add HiSilicon uncore frequency scaling driver
+f5aebc1f2eb7 PM / devfreq: Add HiSilicon uncore frequency scaling driver
+9096bcf42b94 Revert "PM / devfreq: Add HiSilicon uncore frequency scaling driver"
+85502a982830 Huawei iBMA: Added support for Hi1712 Chip
+3bb76d0ec446 crypto: hisilicon/qm - clear the memory before enabling the device
+ebc0aec43c5f ROH: fix variable type inconsistency issue
+b2689450878c ROH: fix security issues and eliminate redundancies
+9c04e8a22461 Fixed the wrong debugfs node name in hisi_spi debugfs initialization
+dd86a2321b0d migration: update status after RAS error
+6401b95d9110 Revert "migration: update status after RAS error"
+1613b09c0133 RDMA/hns: Remove redundant hnae3.h in bond and sysfs
+d86cc1aa2044 RDMA/hns: Use __free_page() to free pages allocated with alloc_page()
+fff01e8744fd RDMA/hns: Fix divide-by-zero error in dca debugfs
+8927338d6a46 RDMA/hns: Add check between dca_min_size and dca_max_size
+9602dcc08417 RDMA/hns: Get messgae length of ack_req from FW
+7bcdfcf8fd32 Revert "net: hns3: add \n at the end when print msg"
+e443ae877789 Revert "net: hns3: Resolved the issue that the debugfs query result is inconsistent."
+ba2d7a579bdc Revert "net: hns3: initialize reset_timer before hclgevf_misc_irq_init()"
+4c8e333f57ed Revert "net: hns3: fix spelling mistake "reg_um" -> "reg_num""
+65406a764d0d Revert "perf arm-spe: Add support for SPE Data Source packet on HiSilicon HIP12"
+b31557e532a7 !16775 [OLK-6.6]fix enfs bug
+ae72360a5e6b fix review issue
+9ef9b8c08d76 fix enfs bug
+76da7c37267a drivers/perf: hisi: Add events and rename event "cycle" for pa_pmu
+2548d1307051 drivers/perf: hisi: Fixes the incorrect bitmask limit for the CPA event sysfs interface
+dc906d7ea8b2 crypto: hisilicon/qm - check whether the input parameters and device PF match
+14fa952ddf53 uacce: removal of the Shared Memory Feature for Queues
+58d438670d2c !16721 cpufreq: CPPC: Don't warn on failing to read perf counters on offline cpus
+ce7f8102e76b drivers/perf: hisi: Add cacheable option for L3C PMU
+f1987fadd0f0 perf: Remove unstable events for uncore L3C PMU
+9b279935679b drivers/perf: hisi: Clarifying event names and fix event ID for pa_pmu
+313828a0bc4d perf iostat: hisi: Fix port range retrival
+7b342952fd52 arm64: topology: Setup amu fie when cpu hotplugging
+2eab37aa8a55 cpufreq: CPPC: Fix error handling in cppc_scale_freq_workfn()
+d08e86c77069 cpufreq: CPPC: Don't warn on failing to read perf counters on offline cpus
+bf5a191bcd55 crypto: hisilicon/qm - check the value obtained from the hardware
+1435c045dd96 crypto: hisilicon/hpre - support the hpre algorithm fallback
+79172d876e50 crypto: hisilicon - implement full backlog support for sec
+cffe7faa1f45 uacce: add queue lock for uacce_get_ss_dma
+963551421f1b uacce: use WARN_ON_ONCE instead of WARN_ON
+cae4eb6e367d !16287 Update the watchdog period according to real CPU frequency
+ff8ea0a771ce openeuler_defconfig: Enable devfreq and hisi_uncore_freq by default
+eb2ab7a165ee PM / devfreq: Add HiSilicon uncore frequency scaling driver
+25a0f5c81f31 PM / devfreq: Allow devfreq driver to add custom sysfs ABIs
+700a7ae7e0e4 PM / devfreq: Check governor before using governor->name
+09ec2ca4c4b7 PM / devfreq: Remove redundant devfreq_get_freq_range() calling in devfreq_add_device()
+73ab103042ca PM / devfreq: Limit max_freq with scaling_min_freq
+bc310f892cb2 PM / devfreq: governor: Replace sscanf() with kstrtoul() in set_freq_store()
+2d85cd41ec6f RDMA/hns: Fix double destruction of rsv_qp
+e0de2edd35c3 arm64/watchdog_hld: Add a cpufreq notifier for update watchdog thresh
+db5d3d2563f4 watchdog/perf: Provide function for adjusting the event period
+ba3143ae58d7 migration: update status after RAS error
+ae08a7c1ec0e !16461 net: hns3: add set_loopback interface to realtek phy driver
+2a581acede34 drm/hisilicon/hibmc: hibmc-drm bugfix for DP
+d6c0faed6fc0 drm/hisilicon/hibmc:fix KVM is not displaying when GRUB VGA is on
+1d8f35456b3a drm/hisilicon/hibmc: fix irq_request()'s irq name variable is local
+ecdb52f7e59d drm/hisilicon/hibmc: fix HPD interrupts triggering the wrong behavior
+5f53f11853a6 scsi: hisi_sas: Fix warning detected by sparse
+5c7d9d52dc06 scsi: hisi_sas: Wait until error handling is complete
+7a12105814a0 scsi: hisi_sas: Code style cleanup
+07d32725b02d scsi: hisi_sas: Call I_T_nexus after soft reset for SATA disk
+19c183030786 scsi: hisi_sas: Use macro instead of magic number
+9b4bc214a3fe Revert "Revert "scsi: hisi_sas: Disable SATA disk phy for severe I_T nexus reset failure""
+8c451a47d1f8 Revert "scsi: hisi_sas: Enable force phy when SATA disk directly connected"
+fc53ba57ea69 crypto: hisilicon/zip - do not expose hashagg algorithm when uacce mode is 2
+8bd947e357eb crypto: hisilicon/trng - use DEFINE_MUTEX() for mutex lock
+1e23bea84379 crypto: hisilicon - enable error reporting again
+74e83fc56852 crypto: hisilicon/qm - alloc power of 2 interrupts
+e1aabc0be251 crypto: hisilicon/qm - fix vfs_num error
+bdc9d15ca5ab uacce: fix unsigned long print format
+6b87cd830359 uacce: delete some redundant code
+5a1b055b7c0a uacce: fix isolate sysfs check condition
+d24e8ee1e72e RDMA/hns: Optimize HW performance by limiting ACK request frequency
+949c2272609e RDMA/hns: Fix scc_param failed logic judgments
+c244828aa907 RDMA/hns: Fix congestion control algorithm parameter range
+a0f3509fdfdb RDMA/hns: Fix address information leakage of DCA memory
+682b4f03450f net: hns3: add set_loopback interface to realtek phy driver
+18e360871c3f add enfs feature
+97dd90cb5c18 !16359 net: hns3: some bugfixes for hns3 driver
+d67093df645e net: hns3: disable interrupt when ptp init failed
+540f79dcf4db net: hns3: avoid unnecessary checking when unmap buffer
+b02dd6315360 net: hns3: fix a use of uninitialized variable problem
+6460d9d3c42d yt6801: Add Motorcomm yt6801 PCIe driver
+2fbde46db56e !16286 arm64: Add support for FEAT_{LS64, LS64_V}.
+2492274e6dc9 KVM: arm64: Enable FEAT_{LS64, LS64_V} in the supported guest
+db144b9863a5 Workaround the issue when compile with CONFIG_FUNCTION_ALIGNMENT_64B
+98809b6ac799 arm64: Add support for FEAT_{LS64, LS64_V}
+077e22a3c65f arm64: Provide basic EL2 setup for FEAT_{LS64, LS64_V} usage at EL0/1
+93dac68276a2 !16300 【olk 6.6】 add two bugfixes for ptp_hisi driver
+194504fea617 ptp: hisi: the print of element in ptp need protected by lock
+5c593d5841fa ptp: hisi: fix list not delete problem
+c93a5d220ac9 Revert "drm/sysfs: Register "ddc" symlink later"
+ceaa7ee1c166 Revert "drm/ast: Implement polling for VGA and SIL164 connectors"
+a7afd19ab790 Revert "drm: Call drm_atomic_helper_shutdown() at shutdown time for misc drivers"
+d4ba9129dc29 Revert "drm/hisilicon/hibmc: select CONFIG_DRM_DISPLAY_DP_HELPER"
+2a2c1880d0d9 Revert "drm/hisilicon/hibmc: Restructuring the header dp_reg.h"
+3eef1c15dca9 Revert "drm/hisilicon/hibmc: Add dp serdes cfg to adjust serdes rate, voltage and pre-emphasis"
+d2720561a0a8 Revert "drm/hisilicon/hibmc: Add dp serdes cfg in dp process"
+0c0df04535a6 Revert "drm/hisilicon/hibmc: Refactor the member of drm_aux in struct hibmc_dp"
+351c46dd8b00 Revert "drm/hisilicon/hibmc: Getting connector info and EDID by using AUX channel"
+29f06ebceb1b Revert "drm/hisilicon/hibmc: Add colorbar-cfg feature and its debugfs file"
+6def4f7d1626 Revert "drm/hisilicon/hibmc: Enable this hot plug detect of irq feature"
+a0255f4907dc Revert "drm/hisilicon/hibmc: Add MSI irq getting and requesting for HPD"
+5919125687be Revert "drm/hisilicon/hibmc: Add vga connector detect functions"
+5bf4c2a19eec Revert "drm/hisilicon/hibmc: fix HPD interrupts triggering the wrong behavior"
+11cd2f1cc67a Revert "drm/hisilicon/hibmc: fix irq_request()'s irq name variable is local"
+0bf0c942a09b net/hinic3: Synchronize new NIC features and bug fixes
+8245465319f6 Add gpio-hisi softdepend
+c3087d4a988a RDMA/hns: Fix the compatibility between the kernel mode and user mode
+c695266dccd2 !15921 Support SMT control on arm64.
+194d888d280e crypto: hisilicon/qm - disable error report before flr
+ee904c709896 hisi_acc_vfio_pci: obtain the mailbox configuration at one time
+ab244f27aff7 crypto: hisilicon/qm - obtain the mailbox configuration at one time
+f7ec1bcfc917 crypto: hisilicon/qm - fix the pf2vf timeout when global reset
+4edd28afb979 crypto: hisilicon/qm - modify interrupt processing resource application
+fab862e98462 crypto: hisilicon/qm - mask axi error before memory init
+25eef041f26c crypto: hisilicon/qm - invalidate queues in use
+2816b110a70a crypto: hisilicon/sec2 - fix memory use-after-free issue
+81f361858711 crypto: hisilicon/sec2 - fix for gcm spec check
+d64825ca8187 crypto: hisilicon/hpre - fix dma unmap sequence
+6464f0e2be55 Revert "RDMA/hns: fix iommu_map_sg() failed when MR bigger than 4G"
+7ad72e3ec27a config: enable CONFIG_HOTPLUG_SMT for arm64
+6c321332e328 arm64: Kconfig: Enable HOTPLUG_SMT
+b103eacd9d10 arm64: topology: Support SMT control on ACPI based system
+893fe82f6b7b arch_topology: Support SMT control for OF based system
+fa9e628b5f11 cpu/SMT: Provide a default topology_is_primary_thread()
+1f871f2df32b Revert "arm64: Kconfig: Enable HOTPLUG_SMT"
+a0d8010f397f !15910 v2  soc cache: Add support for HiSilicon L3 cache
+a39665d1b3ba drm/hisilicon/hibmc: fix irq_request()'s irq name variable is local
+ca17e53be0f7 drm/hisilicon/hibmc: fix HPD interrupts triggering the wrong behavior
+b5f662002c96 soc cache: Modify default config to compile HiSilicon SoC cache driver
+84d2eab3f180 soc cache: Support cache maintenance for HiSilicon SoC Hydra Home Agent
+e6ecc3b028b8 soc cache: Add framework driver for HiSilicon SoC cache
+c574928ff4e7 coresight: tmc: Don't change the buffer size if it's in use
+efd953c21d17 !15882  Updates for HiSilicon L3C PMU driver
+89711c8962cc drivers/perf: hisi: Add support for L3C PMU v3
+43c50937a4f7 drivers/perf: hisi: Refactor the event configuration of L3C PMU
+f0c966398117 drivers/perf: hisi: Extend the field of tt_core
+edb401884a94 drivers/perf: hisi: Extract the event filter check of L3C PMU
+e4003998b8e1 drivers/perf: hisi: Simplify the probe process of each L3C PMU version
+38cd3d496695 drivers/perf: hisi: Export hisi_uncore_pmu_isr()
+ca91831b2e4b drivers/perf: hisi: Relax the event ID check in the framework
+e52b830d7e4f !15838  General updates of HiSilicon PMU drivers
+c8a0b2b895ae migration: adapt to new migration configuration
+060adc49bea1 migration: qm updates BAR configuration
+949aca4013c7 migration: update BAR space size
+3bf480fa8dae hisi_acc_vfio_pci: update function return values
+e809f36681f6 hisi_acc_vfio_pci: bugfix live migration function without VF device driver
+395df429d184 hisi_acc_vfio_pci: bugfix the problem of uninstalling driver
+b953d4187fcf hisi_acc_vfio_pci: bugfix cache write-back issue
+fccc0a501bff hisi_acc_vfio_pci: add eq and aeq interruption restore
+6026c4c692a4 hisi_acc_vfio_pci: fix XQE dma address error
+f60807aa1203 perf arm-spe: Add support for SPE Data Source packet on HiSilicon HIP12
+753e6fdae481 drivers/perf: hisi: Add support for HiSilicon MN PMU driver
+8c762db2e037 drivers/perf: hisi: Add support for HiSilicon NoC PMU
+16d89b8d440b drivers/perf: hisi: Support PMUs with no interrupt
+031c2ea84dfa drivers/perf: hisi: Relax the event number check of v2 PMUs
+3ef96e29c36b drivers/perf: hisi: Add support for HiSilicon SLLC v3 PMU driver
+e69931509d9e drivers/perf: hisi: Use ACPI driver_data to retrieve SLLC PMU information
+4f48072dbafd drivers/perf: hisi: Add support for HiSilicon DDRC v3 PMU driver
+42b13673395a drivers/perf: hisi: Simplify the probe process for each DDRC version
+72bb8f29bf08 drivers/perf: hisi: Delete redundant blank line of DDRC PMU
+80198a3a693a drivers/perf: hisi: Fix incorrect variable name "hha_pmu" in DDRC PMU driver
+22b9ee16b7e7 drivers/perf: hisi: Export associated CPUs of each PMU through sysfs
+3e937c494366 drivers/perf: hisi: Provide a generic implementation of cpumask/identifier
+8a46da9ebd91 drivers/perf: hisi: Add a common function to retrieve topology from firmware
+09de6359c4b2 drivers/perf: hisi: Extract topology information to a separate structure
+f20fe7dab057 drivers/perf: hisi: Refactor the detection of associated CPUs
+2f4c4159610a drivers/perf: hisi: Migrate to one online CPU if no associated one online
+ba4e3868179f drivers/perf: hisi: Don't update the associated_cpus on CPU offline
+febbbbc68999 drivers/perf: hisi: Define a symbol namespace for HiSilicon Uncore PMUs
+43fb20d84f43 x86: openeuler_defconfig add CONFIG_VFIO_DEBUGFS=y
+994721c68a08 arm64: openeuler_defconfig add CONFIG_VFIO_DEBUGFS=y
+d0171cb565db perf stat: Enable iostat mode for HiSilicon PCIe PMU
+5c39848a8ac1 vfio: fix kabi breakage due to struct vfio_device and enum vfio_device_mig_state
+920413b615d0 Revert "vfio/migration: added map length page alignment"
+85c22a608ba7 Revert "vfio/migration: bugfix some driver code"
+2332ae35e7ad Revert "vfio/migration: add eq and aeq interruption restore"
+dc00b359f114 Revert "vfio/migration: bugfix cache write-back issue"
+c162fdde0977 Revert "vfio/migration: remove unused local variable"
+ca047573c55d Revert "hisi-acc-vfio-pci:add DFX for acc migration driver"
+78c916e3ecf4 Revert "hisi_acc_vfio_pci: add exception error handling"
+6862b8a586ad Revert "migration: fix reference counting exception issue"
+d2d39b9d3908 Revert "migration: modify dfx error type without VM driver"
+08ae1bcf1f9c Revert "crypto: hisilicon/qm - fix the pf2vf timeout when global reset"
+ec30309528f5 Revert "crypto: hisilicon/qm - obtain the mailbox configuration at one time"
+27a56c66cf64 Revert "crypto: hisilicon/sec2: fix memory use-after-free issue"
+345c4f626917 Revert "crypto: hisilicon/sec2 - fix for aead icv error"
+f81d8f03a083 Revert "crypto: hisilicon/sec2 - fix for aead invalid authsize"
+77828f8c5605 Revert "crypto: hisilicon/qm - check device status before sending mailbox"
+d1f6acc6f5f5 Revert "hisi_acc_vfio_pci: obtain the mailbox configuration at one time"
+a4bc05b806ec Revert "crypto: hisilicon/qm - disable error report before flr"
+9a8ae9304c78 RDMA/hns: Fix remove debugfs after device has been unregistered
+e791a51159a4 RDMA/hns: Reorder uctx deallocation
+159da2001818 RDMA/hns: Fix a meaningless loop in free_buffer_pages_proc()
+b6ff92cad74b RDMA/hns: Fix DCA error path in alloc_wqe_buf()
+cfa4eb7bfca1 RDMA/hns: Fix mismatched kzalloc vs kvfree
+cf5c1458d300 RDMA/hns: Fix delay-destruction mechanism not processing kernel db
+c132cb0babae RDMA/hns: Fix delayed destruction of db not taking effect
+f223aab184cc RDMA/hns: Move mtr_node into the mtr struct
+fe3ae2c2c96b RDMA/hns: Change mtr member to pointer in hns QP/CQ/MR/SRQ/EQ struct
+68ddb3c4b5e0 uacce: fix for the numa distance calculation
+c33cf4e786ba uacce: fixes the mutex repeatedly locking error
+56a824d811e8 perf: Configure BRBE correctly on VHE host
+8945c86d86ee hwtracing: hisi_ptt: Check duplicate filters before allocation
+049045f499e1 hwtracing: hisi_ptt: Initialize the filter sysfs attribute when allocation
+1b704358448e Revert "net: hns3: add sync command to sync io-pgtable"
+388fd34dc506 BMA: Fix Oops and spin lock deadlock problem, and change the version number.
+f2e3644e8b78 Revert "RDMA/hns: Fix UAF for cq async event"
+961f76b23c50 Revert "RDMA/hns: Fix a missing check of atomic wr length"
+f16e2ce3a1ce Revert "RDMA/hns: Check atomic wr length"
+9cbf12336cb6 RDMA/hns: Fix unmatch exception handling when request_irq() fails
+a544f0ba6285 Add Huawei Intelligent Network Card Driver:hibifur
+f0ae06285ffd Revert "RDMA/hns: Fix accessing invalid dip_ctx during destroying QP"
+cd982c1a9995 scsi: hisi_sas: Enable force phy when SATA disk directly connected
+38101b435750 RDMA/hns: Fix creating GSI QP in non-extended SGE QP bank
+e623afb45e58 crypto: hisilicon/trng - support to obtain random numbers from soft algorithm
+9112ff5e3b79 crypto: hisilicon/sec2 - fix for aead invalid authsize
+d71a71d76025 crypto: hisilicon/sec2 - fix for aead icv error
+c9781f87fe6b crypto: hisilicon/qm - disable error report before flr
+0bbe5606a63a Revert "perf: Add PMCG platform information for HiSilicon HIP09A"
+3258b093f052 migration: modify dfx error type without VM driver
+8e391906aa8b uacce: add mutex for check qfr
+3cbc990840bc crypto: hisilicon_qm - fix the uacce_alloc return value check
+642aa7325494 uacce: add stop_queue to replace put_queue in ioctl
+2ab62c81ce5c crypto: hisilicon_zip - correct the wrong word in the printed information
+2342a7d28af3 uacce: check the qfr address before releasing the qfr
+8749259075c4 uacce: add error number for the unsupported mremap
+35d1a1e0cf8c drivers/perf: hisi: Add support for HiSilicon DDRC v3 PMU driver
+0c4f928ec917 KVM: arm64: vgic-v3: Fix a issue of hip10 erratum 162200806
+7f3dd3e576cc irqchip/gic-v3: Exclude GICv4.1 for hip10 erratum 162200803
+7bee51111a85 scsi: hisi_sas: Add latest_dump for the debugfs dump
+cb0cc10bf4e8 scsi: hisi_sas: Create all dump files during debugfs initialization
+b18797bd0139 scsi: hisi_sas: Update v3 hw STP_LINK_TIMER setting
+197d8469b845 scsi: hisi_sas: Add time interval between two H2D FIS following soft reset spec
+d67181e3aed3 scsi: hisi_sas: Update disk locked timeout to 7 seconds
+e92d22ee9c6a scsi: hisi_sas: Default enable interrupt coalescing
+4b586b3ee12d scsi: hisi_sas: Add cond_resched() for no forced preemption model
+7398a36c7e9d scsi: hisi_sas: Reset PHY again if phyup timeout
+2feb38eaf700 scsi: hisi_sas: Enable all PHYs that are not disabled by user during controller reset
+d48cefbbde47 scsi: hisi_sas: Add firmware information check
+8208d1a01ad0 scsi: hisi_sas: Create trigger_dump at the end of the debugfs initialization
+55c81df5ea58 scsi: hisi_sas: Adjust priority of registering and exiting debugfs for security
+fae6c6788ec0 RDMA/hns: Fix accessing invalid dip_ctx during destroying QP
+0438e5a0a6c5 !13810 【olk 6.6】 net: hns3: add mac tunnel number query
+6976e22a1c04 migration: fix reference counting exception issue
+42f4c7fe8a1f Revert "crypto: hisilicon/qm - reset device before enabling it"
+503455e46e14 Revert "crypto: hisilicon/qm - inject error before stopping queue"
+2af440eaaa57 Revert "crypto: hisilicon/qm - modify interrupt processing resource application"
+ec7cde26e6a0 Revert "crypto: hisilicon/qm - mask error bit before flr"
+18852c48d135 Revert "crypto: hisilicon/qm - disable same error report before resetting"
+0d63d1d81952 Revert "crypto: hisilicon/hpre - mask cluster timeout error"
+453efe3dea0c Revert "crypto: hisilicon/zip - optimize the address offset of the reg query function"
+9f47e7c05913 Revert "crypto: hisilicon/qm - adjust the internal processing sequence of the vf enable and disable"
+47d680b6a161 net/hinic3: Support new RX feature
+74e384626270 net/hinic3: Support new TX feature
+b3681d176151 net: hns3: add mac tunnel number query
+417fd72b4d3b perf: Add PMCG platform information for HiSilicon HIP09A
+07761b30fb43 RDMA/hns: Fix bonding failure due to wrong reset_state
+84d0c33e8c1c arm64/perf: Enable branch stack sampling
+209f40403456 RDMA/hns: Fix RoCEE hang when multiple QP banks use EXT_SGE EXT_SGE
+5b4694150feb RDMA/hns: Use one CQ bank per context
+e3c28592e3ea RDMA/hns: Fix the modification of max_send_sge
+8e668a71838e RDMA/hns: Fix "Should it be static?" warnings
+c6d6af3dcca3 RDMA/hns: Fix dereference of noderef expression
+053bf134f233 RDMA/hns: Fix list_*_careful() not being used in pairs
+bf8042f8fadf RDMA/hns: Fix a meaningless loop in active_dca_pages_proc()
+e519f15b907a RDMA/hns: Fix possible RAS when DCA is not attached
+c66cd73ad8d0 RDMA/hns: Fix integer overflow in calc_loading_percent()
+c78aee253fff RDMA/hns: Fix mixed use of u32 and __le32 in sysfs
+3d57d0f4604a RDMA/hns: Fix concurrency between sysfs store and FW configuration of scc params
+5a71b75e363e RDMA/hns: Fix wrong output of sysfs scc pram when configuration failed
+271aee743427 RDMA/hns: Fix HW UAF when destroy context timeout
+0908fafca4fd net/hinic3: Support New SDK and NIC features
+2d861e688825 Net: nebula_matrix: fix ci compile nbl_ethtool.c warning
+432279e0c75d Net: nebula_matrix: fix ci build err
+951c5e26f86a PCI/ASPM: Update ASPM sysfs on MFD function removal to avoid use-after-free
+13d73fd9fbe1 RDMA/hns: Fix DCA mmap area PUAF
+d2a5205426c8 Revert "RDMA/hns: Fix flush cqe error when racing with destroy qp"
+a9df8721ca12 Revert "RDMA/hns: Fix missing spin_lock_init() for qp flush lock"
+8d65cdad5ea8 Net: nebula_matrix: fix ci build warning
+69181c3c9413 Net: nebula_matrix: fix ci build warning
+5a541e4108fc drivers: misc: uacce: bugfix for MAX_ORDER
+c6c032ba91d1 RDMA/hns: Fix missing spin_lock_init() for qp flush lock
+9130e79bca7e RDMA/hns: Fix flush cqe error when racing with destroy qp
+89e09350e943 RDMA/hns: Fix new mmaped pages during resetting
+a119113e2c4f net/hinic3: fix version showed in ethtool
+8ba2fecdca94 Open the CONFIG for spidev.ko
+a976860a604e RDMA/hns: Fix the overflow risk of hem_list_calc_ba_range()
+503de6c485ce RDMA/hns: Fix Use-After-Free of rsv_qp on HIP08
+bdca663d7354 Revert "RDMA/hns: Fix Use-After-Free of rsv_qp"
+a9da7d06e0b7 Revert "RDMA/hns: Fix the overflow risk of hem_list_calc_ba_range()"
+81a41d2ac1de !11747 [OLK 6.6] some bugfixes for hns3
+bb472ba3516b net: hns3: fix concurrent setting vlan filter issue
+e5f144ab10a7 net: hns3: fix snprintf() is printing too much problem
+b0b062c86700 net: hns3: make sure ptp clock is unregister and freed if hclge_ptp_get_cycle returns an error
+bde0234d9496 net: hns3: fix spelling mistake "reg_um" -> "reg_num"
+9ba55f4e8c40 net: hns3: fixed hclge_fetch_pf_reg accesses bar space out of bounds issue
+7690ff637839 net: hns3:support enable or disable pfc strom prevent
+b7d644edcf29 !11675 【OLK 6.6】net: hns3: some bugfixes for hns3 driver
+233f4df43864 net: hns3: Resolved the issue that the debugfs query result is inconsistent.
+5c72e8a49b23 net: hns3: fixed reset failure issues caused by the incorrect reset type
+5c8925392650 net: hns3: fix missing features due to dev->features configuration too early
+e4a624e3e991 net: hns3: add sync command to sync io-pgtable
+94ada6d82de8 net: hns3: default enable tx bounce buffer when smmu enabled
+061196628424 net: hns3: don't add the len of vlan head if skb_vlan_pop failed
+c0eab033cbfb net: hns3: delete redundant enabling actions for Layer 2 fowarding
+1cd3626effdd BMA: Fix edma driver initialization problem and change the version number.
+99f1646058e5 Revert "gpiolib: acpi: Fix failed in acpi_gpiochip_find() by adding parent node match"
+833e2e8d8a5e !11465 【olk 6.6】net: hns3: some bugfixes for netdev
+02554582d076 net: hns3: fix kernel crash when 1588 is sent on HIP08 devices
+9e4dbb8ada72 net: hns3: initialize reset_timer before hclgevf_misc_irq_init()
+855c9c0b80af net: hns3: don't auto enable misc vector
+4b8492800cb5 roh/core: Avoid null pointer access and optimize code.
+3ee70b7bb6f9 Revert "RDMA/hns: Support RDMA_CM in ROH mode"
+af576d7c91e0 RDMA/hns: Support getting GRH for UD in RoH mode when NLP = 0
+849087234810 roh/core: Support macvlan in roh.
+b4d5359e26bf roh/hns3: Add ROH client case in hclgevf_init_client_instance.
+9bb5bc12a7b6 roh/hns3: Fix IMP reset vlan unusable.
+f167a191400c Revert "spi: hisi-kunpeng: Add validation for the minimum value of speed_hz"
+d279648af01c Revert "spi: Add verification for the max_frequency provided by the firmware"
+1e6f603a806a RDMA/hns: Fix concurrency issue between bond work and bond event
+5f6eff20f2d0 RDMA/hns: Fix UAF in clear bond printing
+752ec1d3b2d1 RDMA/hns: Encapsulate upper event and lowerstate event handlers
+953d7e866895 RDMA/hns: Register notifier block of bonding events in bond_grp
+2583ba62d504 BMA/kbox_drv: Change the version number.
+504ab3ec7d85 BMA/veth_drv: Change the version number.
+7b27e19e44f3 BMA/cdev_drv: Change the version number.
+7079518cf8ef BMA/edma_drv: Fix DMA reset problem and change the version number.
+fe88d67a7c94 RDMA/hns: Fix some mutex UAF
+1be0fa60c438 net/ethernet/huawei/hiroce3: Fix allmodconfig build frame size error
+d7b58db00283 !8107 [OLK 6.6]net: hns3: fix kernel crash when devlink reload  during pf/vf initialization
+4676bc18a044 net/ethernet/huawei/hiroce3: Fix vf init and common user permissions issue
+7715d5e52b05 {topost} net: hns3: fix kernel crash when devlink reload during vf initialization
+45e31223cfce {topost} net: hns3: fix kernel crash when devlink reload during pf initialization
+ade2ed30ed59 net/ethernet/huawei/hiroce3: Fix allmodconfig build error
+cb0003ae0500 irqchip: gicv3: Add workaround for hip09 erratum 162200806
+12e11032205e irqchip: gicv3: Add workaround for hip09 erratum 162200803
+6cca64db8b0c net: hns3: using cpumask_copy when set value to cpumask_t
+a2205b33fda7 net: hns3: don't need to check an unsigned number is less than 0
+c2ab7cfeea9d net: hns3: add \n at the end when print msg
+8430f52a220e net: hns3: add cond_resched() to hns3 ring buffer init process
+e6917fe793ed net: hns3: fix kernel crash problem in concurrent scenario
+b641667d3d16 net: hns3: revert "net: hns3: fix port vlan filter not disabled problem in dynamic vlan mode"
+51291a22864a spi: hisi-kunpeng: Add validation for the minimum value of speed_hz
+8c9aeaf8e93d spi: Add verification for the max_frequency provided by the firmware
+4ce2d73fdc5b net: hns3: Fix ROH mac address initialization.
+fe9e7848a6b8 gpiolib: acpi: Fix failed in acpi_gpiochip_find() by adding parent node match
+3cf71ab1a46d uacce: fix for cdev memory leak
+7554d787bfa4 crypto: hisilicon/qm - adjust the internal processing sequence of the vf enable and disable
+f523e60dd979 crypto: hisilicon/zip - optimize the address offset of the reg query function
+8cde9df37098 RDMA/hns: Fix soft lockup under heavy CEQE load
+a91843046b2a RDMA/hns: Fix sleeping in spin_lock critical section
+e96a09a3ded1 RDMA/hns: Fix Use-After-Free of rsv_qp
+8fdd069567a3 RDMA/hns: Fix a missing check of atomic wr length
+8ff46579788b net: hns3: revert "net: hns3: dump more reg info based on ras mod"
+bbaf724b3601 net: hns3: revert "net: hns3: add command queue trace for hns3"
+8b5d3f1c1145 net: hns3: revert "net: hns3: add support to query scc version by devlink info"
+c038d845b9e0 i2c: hisi: Correct the description comment for PIN_MUX METHOD
+277144f8e4fd i2c: hisi: Add I2C controller reset and initialization proccess in bus recovery action
+7de1e2ce6e0d !6651 [OLK - 6.6]net: hns3: add support for Hisilicon ptp sync device
+6773f12aed5e !6647  infiniband/hw/hiroce3: Add Huawei Intelligent Network Card RDMA Driver
+e6aa0ecf50a8 net: hns3: add support for Hisilicon ptp sync device
+5bc8dbb5fdf5 infiniband/hw/hiroce3: Add Huawei Intelligent Network Card RDMA Driver
+4213ff7957de net/ethernet/huawei/hinic3: Add the CQM on which the RDMA depends
+b0e9b902a00a irqchip: gic-v3: Collection table support muti pages
+0dc02967e031 RDMA/hns: Fix incorrect variable usage in scc_attr_is_visible()
+386f263ad584 RDMA/hns: Fix null pointer when alloc_scc_param() fails
+545527086375 RDMA/hns: Fix scc_param delay_work to execute after sysfs shutdown
+ce3f7c202acb RDMA/hns: Add mutex_destroy() to destroy the mutex
+faf2f4598235 RDMA/hns: Fix a potential Sleep-in-Atomic-Context
+c7e9cb87d447 RDMA/hns: Support RDMA_CM in ROH mode
+5f0368cab247 RDMA/hns: Support for ROH
+77efec935cba RDMA/hns: Add new device ID
+31eccbf1110d RDMA/hns: Fix long waiting cmd event when reset
+b2156fee2694 RDMA/hns: Fix the overflow risk of hem_list_calc_ba_range()
+04c5d76e4f15 RDMA/hns: Fix simultaneous reset and resource deregistration
+c063a37ae2e4 RDMA/hns: Fix cpu stuck by printings during reset
+b14a38476231 RDMA/hns: Fix missing capacities in query_device()
+813b1ee74ff3 RDMA/hns: Fix missing resetting notify
+603a854f3958 RDMA/hns: Remove extra blank line in get_sge_num_from_max_inl_data()
+0a0f547ddb53 RDMA/hns: Use complete parentheses in macros
+017106ac3561 RDMA/hns: fix iommu_map_sg() failed when MR bigger than 4G
+ff2936dd71fc RDMA/hns: Fix DCA's dependence on ib_uverbs
+fca88ab06e41 RDMA/hns: Fixes concurrent ressetting and post_recv in DCA mode
+0e6c7aaae120 RDMA/hns: Optimize user DCA perfermance by sharing DCA status
+640cb0880216 RDMA/hns: Add debugfs support for DCA
+ef35d79d91ed RDMA/hns: Add DCA support for kernel space
+b480b0a0d210 RDMA/hns: Add method to query WQE buffer's address
+70d469ff011b RDMA/hns: Add method to detach WQE buffer
+89c6a0722a75 RDMA/hns: Setup the configuration of WQE addressing to QPC
+10bb3b802412 RDMA/hns: Add method for attaching WQE buffer
+a653035dfd97 RDMA/hns: Configure DCA mode for the userspace QP
+a54178649b0e RDMA/hns: Add method for shrinking DCA memory pool
+2543c70aeff9 RDMA/hns: Introduce DCA for RC QP
+931d277db5ac irqchip/gicv3-its: Add workaround for hip09 ITS erratum 162100801
+7065aeaefe27 Revert "scsi: hisi_sas: Disable SATA disk phy for severe I_T nexus reset failure"
+8168e5837386 scsi: hisi_sas: Add slave_destroy interface for v3 hw
+88770a5bd0c2 scsi: hisi_sas: Modify the deadline for ata_wait_after_reset()
+554e8b22a702 scsi: libsas: Allocation SMP request is aligned to ARCH_DMA_MINALIGN
+055771cc809e scsi: hisi_sas: Check usage count only when the runtime PM status is RPM_SUSPENDING
+6070f51b38f8 scsi: hisi_sas: Handle the NCQ error returned by D2H frame
+8ee689f87068 net/hinic: Fix several compilation warnings with aarch64-openEuler-linux toolchain
+d5dc3ac17c8a irqdomain: Fix driver re-inserting failures when IRQs not being freed
+617ccb8e0f9f net: hns3: fix port vlan filter not disabled problem in dynamic vlan mode
+2a0cdac65f9c crypto: hisilicon/sec2: fix memory use-after-free issue
+dd4603cbda6e crypto: hisilicon/qm - hardware error does not reset during binding/unbinding
+96db7c1578af crypto: hisilicon/qm - check device status before sending mailbox
+73e434ac954d crypto: hisilicon/qm - mask error bit before flr
+e4548b19ab42 crypto: hisilicon/qm - fix the pf2vf timeout when global reset
+80a16e23eea7 crypto: hisilicon/qm - obtain the mailbox configuration at one time
+5b94d36cb90a crypto: hisilicon/hpre - mask cluster timeout error
+4045929e6445 crypto: hisilicon/qm - disable same error report before resetting
+55e6670868e4 crypto: hisilicon/qm - modify interrupt processing resource application
+139e369d1dd1 crypto: hisilicon/qm - reset device before enabling it
+67545d866199 openeuler_defconfig: enable HISI_ACC_VFIO_PCI=m
+33da5907acee Revert "openeuler_defconfig: enable HISI_ACC_VFIO_PCI=m"
+5899b8a1a5fe scsi: sd: try more retries of START_STOP when resuming scsi device
+214448d137fc roh/hns3: Fix the processing flow of ROH CMDq during the reset process.
+cb1db04005fe roh/core: Synchronously update the mac address of the vlan device when configuring the vlan device ip
+f6a782c909e3 roh/hns3: Fix ROH multi-BD cmdq issue
+0c8127d51366 roh/hns3: Add support for roh dfx(debugfs)
+3e217290e0a3 roh/hns3: Add support for roh reset
+0885964daa1c roh/core: Add support for inetaddr notifier in roh/core
+cef9c4e502b7 roh/hns3: Add support for roh abnormal interruption
+636e8f8fbc6f roh/core: Add roh device sysfs node
+e56848156a84 roh/hns3: Add ROH cmdq interface support
+830e17eb2f43 roh/hns3: Add ROH hns3 driver and register a ROH device
+7effd8671b13 roh/core: Add ROH device driver
+75179831a37b net: hns3: add support for ROH reset
+c2e534181a29 net: hns3: intercept invalid MAC address setting in ROH
+7b6cc4e1d949 configs: add config BMA to config files
+4b4aa2fdd905 Huawei BMA: Adding Huawei BMA driver: cdev_veth_drv
+cd2978286f40 Huawei BMA: Adding Huawei BMA driver: host_kbox_drv
+0cafdd73feea Huawei BMA: Adding Huawei BMA driver: host_veth_drv
+0b6609ecfba8 Huawei BMA: Adding Huawei BMA driver: host_cdev_drv
+f0db1bf58525 Huawei BMA: Adding Huawei BMA driver: host_edma_drv
+2efafc66f3aa RDMA/hns: Refactor hns_roce_alloc_ucontext()
+459c5f61b27e RDMA/hns: Fix missing reset notification by user space driver
+9f651379c548 RDMA/hns: Kernel notify usr space to stop ring db
+9e5bcc705b0f RDMA/hns: Support flexible wqe buffer page size
+7da28effabce net: hns3: default select PAGE_POOL_STATS
+e992b88fa60f net: hns3: support set/get VxLAN rule of rx flow director by ethtool
+1ae9df6e2087 net: ethtool: add VxLAN to the NFC API
+c830de68d181 net: hns3: add support for ROH ras
+cb1974f0b1de net: hns3: fix bug for init roh client instance
+f10325965f9c net: hns3: HNAE3 framework add support for ROH client
+92e27ee40a7a net: hns3: add support handling tx dhcp packets for ROH
+c7489eeb1b4e net: hns3: support arp proxy
+3e201abc6b26 net: hns3: add arp proxy switch in ethtool
+ac104890e279 net: hns3: support tc limit rate
+889b4ada3136 net: hns3: support tc command with max rate parameter
+46685dc28d52 net: hns3: add ROH MAC type definitions and support query MAC type
+4aef02aea0e9 net: hns3: Add support for some CMIS transceiver modules
+d5797eb9d5ba net: sfp: Synchronize some CMIS transceiver modules from ethtool
+676df2864a90 net: hns3: add command queue trace for hns3
+f77ab3f8edf6 net: hns3: dump more reg info based on ras mod
+72c409450464 net: hns3: add support for page_pool_get_stats
+33443330321b net: hns3: add support to query scc version by devlink info
+055278b3389c net: hns3: correct the logic of hclge_sync_vf_qb_mode()
+494f6ed87ea9 net: hns3: add support for FD counter
+7bf2d3bae4bb net: hns3: allocate fd counter for queue bonding
+bc1a3cc2f196 net: hns3: refactor the debugfs for dumping FD tcam
+285f988e9d3a net: hns3: add queue bonding mode support for VF
+571ef5262a0d net: hns3: add support for queue bonding mode of flow director
+decc5b842f27 crypto/trng: Remove the automatic loading of the hisi_trng driver
+38cad8c5bcc4 crypto: hisilicon/trng - use %u to print u32 variables
+626b2b6ef457 ipmi: Add erratum 162102203 config to enable workaround for SMS message processing timeout
+6449ff7a5a2b ipmi: Errata workaround to prevent SMS message processing timeout
+dcb286ce50a3 net/hinic3: add huawei/hinic3 driver
+20b2bb08af09 crypto: hisilicon/qm - register to UACCE subsystem in UACCE_MODE_NOIOMMU mode
+3f9e40fad6b1 crypto: hisilicon/qm - get the type of iommu
+c0b0e89513ec uacce: support UACCE_MODE_NOIOMMU mode
+9bbe71b09b4a Revert “Fix the header file location error and adjust the function and structure version.”
+5f01b0845aee net: hns3: add input parameters checking
+9031e8eb57ff net: hns3: add extend interface support for read and write phy register
+dc76673fa716 net: hns3: add support set led
+59da8a2266ab net: hns3: add support set mac state
+e6a25747d013 net: hns3: add support detect port wire type
+13dc8adbfa8f net: hns3: add support PF provides customized interfaces to detect port faults.
+1fdc2de79ff9 net: hns3: support set pfc pause trans time
+0f4d888eac41 net: hns3: add support disable nic clock
+7666d398fc70 net: hns3: add support config and query serdes lane status
+d12692b57a51 net: hns3: add supports configure optical module enable
+d2456137e73d net: hns3: add support query the presence of optical module
+85d6de79b105 net: hns3: add support modified tx timeout
+96debf1be1b5 net: hns3: add support query port ext information
+434e657f0ff2 net: hns3: add support configuring function-level interrupt affinity
+9f02b418fdec net: hns3: add support clear mac statistics
+3f8438914ae1 net: hns3: add support to get/set 1d torus param
+b606898ebe0a net: hns3: add supports fast reporting of faulty nodes
+2651bcce5e20 net: hns3: add supports pfc storm detection and suppression
+5a74bf5a90b3 net: hns3: add support customized exception handling interfaces
+26d71e7c13cf RDMA/hns: Fix the concurrency error between bond and reset.
+c6a74a609935 RDMA/hns: Fix the device loss after unbinding RoCE bond resource slave
+d63b4ff4b181 RDMA/hns: Fix wild pointer error of RoCE bonding when rmmod hns3
+62d059b9ddbc RDMA/hns: Support reset recovery for RoCE bonding
+f49680531a2a RDMA/hns: Add functions to obtain netdev and bus_num from an hr_dev
+857e91047a75 RDMA/hns: Support dispatching IB event for RoCE bonding
+c976ecf562ca RDMA/hns: Set IB port state depending on upper device for RoCE bonding
+2004b3f9092a RDMA/hns: Support RoCE bonding
+9c1c9598010f net/hinic: Update Huawei Intelligent Network Card Driver: hinic
+ce5727c3a831 RDMA/hns: Add support for sending port down event fastly
+1364a111e57b RDMA/hns: Deliver net device event to ofed
+41da9cd8456d RDMA/hns: Support congestion control algorithm parameter configuration
+e7c278936bab xhci:fix USB xhci controller issue
+9d5aecce20bc Add the verification operation after the bus recovery operation obtains resources through the ACPI
+bdc031294c4d i2c: hisi: Add gpio bus recovery support
+75ef86883c94 perf hisi-ptt: Fix one memory leakage in hisi_ptt_process_auxtrace_event()
+e3a386e933df Fix the header file location error and adjust the function and structure version.
+9d8c4637a63e hwtracing: hisi_ptt: Move type check to the beginning of hisi_ptt_pmu_event_init()
+d0acb51bbfac RDMA/hns: Support DSCP of userspace
+0b2a385b8e9b RDMA/hns: Append SCC context to the raw dump of QP Resource
+f8aec7573b87 [PATCH] frv: force serial driver inclusion

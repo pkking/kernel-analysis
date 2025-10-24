@@ -1,0 +1,411 @@
+3fd1a23e9408 fs,hugetlb: fix NULL pointer dereference in hugetlbs_fill_super
+54fc65a8c41d cxl/hdm: Fix && vs || bug
+7da12864f833 cxl/pci: Change CXL AER support check to use native AER
+725b4d23941f cxl/core/regs: Rework cxl_map_pmu_regs() to use map->dev for devm
+8131f119d791 cxl/core/regs: Rename phys_addr in cxl_map_component_regs()
+e550b43a4542 PCI/AER: Unmask RCEC internal errors to enable RCH downstream port error handling
+be89671ba80a PCI/AER: Forward RCH downstream port-detected errors to the CXL.mem dev handler
+2a0564440684 cxl/pci: Disable root port interrupts in RCH mode
+15fac6e37afd cxl/pci: Add RCH downstream port error logging
+63a0bbd27c37 cxl/pci: Map RCH downstream AER registers for logging protocol errors
+3306919801b6 cxl/pci: Update CXL error logging to use RAS register address
+8d57e18f812a PCI/AER: Refactor cper_print_aer() for use by CXL driver module
+99786bc957ac cxl/pci: Add RCH downstream port AER register discovery
+95b67895f310 mm: memcg: fix split queue list crash when large folio migration
+d151025ac030 hugetlb: memcg: account hugetlb-backed memory in memory controller
+cd0b9cc1b51f memcontrol: only transfer the memcg data for migration
+8cfedd6d48f5 memcontrol: add helpers for hugetlb memcg accounting
+b5ff15755f5f cgroup: use legacy_name for cgroup v1 disable info
+d9132b72ce83 blk-cgroup: bypass blkcg_deactivate_policy after destroying
+617188671d90 cgroup: Check for ret during cgroup1_base_files cft addition
+c6c40002f8c2 perf/x86/amd: Reject branch stack for IBS events
+3cbb7be5e6de RDMA/hns: Fix memory leak in free_mr_init()
+9d93f862f296 RDMA/hns: Remove unnecessary checks for NULL in mtr_alloc_bufs()
+445c33f1b8b5 RDMA/hns: Add a max length of gid table
+141f2ce83227 RDMA/hns: Response dmac to userspace
+a19bcbc3f063 RDMA/hns: Rename the interrupts
+db90f0012b30 RDMA/hns: Support SW stats with debugfs
+ece45e264d71 RDMA/hns: Add debugfs to hns RoCE
+bf4ef3993af2 RDMA/hns: Fix inappropriate err code for unsupported operations
+6873bc7b96ed zswap: change zswap's default allocator to zsmalloc
+18de30bbfcc3 dax, kmem: calculate abstract distance with general interface
+cc0a09f2368e acpi, hmat: calculate abstract distance with HMAT
+7432817c6f3e acpi, hmat: refactor hmat_register_target_initiators()
+b46adc1a1de8 memory tiering: add abstract distance calculation algorithms management
+de75cb477d31 mm: kmem: properly initialize local objcg variable in current_obj_cgroup()
+bcfe6bd5c884 mm: kmem: reimplement get_obj_cgroup_from_current()
+f027f1510e9d percpu: scoped objcg protection
+7f4506136827 mm: kmem: scoped objcg protection
+0cc9a7e2d07e mm: kmem: make memcg keep a reference to the original objcg
+da0c01d50444 mm: kmem: add direct objcg pointer to task_struct
+a710e0bf4e61 mm: kmem: optimize get_obj_cgroup_from_current()
+d28577659154 perf vendor events amd: Add Zen 4 memory controller events
+d7b1b5b522c2 perf/x86/amd/uncore: Pass through error code for initialization failures, instead of -ENODEV
+523ec8402079 perf/x86/amd/uncore: Fix uninitialized return value in amd_uncore_init()
+3d077bb4b569 perf/x86/amd/uncore: Add memory controller support
+864935cc28fb perf/x86/amd/uncore: Add group exclusivity
+13c2fde09ada perf/x86/amd/uncore: Use rdmsr if rdpmc is unavailable
+e31410969eb2 perf/x86/amd/uncore: Move discovery and registration
+e6e832e8cdf1 perf/x86/amd/uncore: Refactor uncore management
+265539592fcd cxl/port: Remove Component Register base address from struct cxl_port
+48e9efa54bec cxl/pci: Remove Component Register base address from struct cxl_dev_state
+314d6b52b22b cxl/hdm: Use stored Component Register mappings to map HDM decoder capability
+981380b1a2f9 cxl/pci: Store the endpoint's Component Register mappings in struct cxl_dev_state
+df3dc38c1b34 cxl/port: Pre-initialize component register mappings
+dbc267d7b2be cxl/port: Rename @comp_map to @reg_map in struct cxl_register_map
+e1d3ea90137c RDMA/hns: Support SRQ record doorbell
+8e47a7a73ae6 RDMA/hns: Support SRQ restrack ops for hns driver
+e4a4b2090982 RDMA/core: Add support to dump SRQ resource in RAW format
+01d63c6a8afe RDMA/core: Add dedicated SRQ resource tracker function
+c7f05e1f8071 ksmbd: fix slab-out-of-bounds in smb_strndup_from_utf16()
+6aae7d18b1dd ubifs: fix possible dereference after free
+28cf2c9c24ad powerpc: Add PVN support for HeXin C2000 processor
+404a20185859 riscv: convert to use arch_cpu_is_hotpluggable()
+e785b5a370b2 riscv: Switch over to GENERIC_CPU_DEVICES
+5b77fe2e54da LoongArch: convert to use arch_cpu_is_hotpluggable()
+90f5e8c5781f LoongArch: Use the __weak version of arch_unregister_cpu()
+7a8dab0d1f42 LoongArch: Switch over to GENERIC_CPU_DEVICES
+584ef75057c3 x86/topology: convert to use arch_cpu_is_hotpluggable()
+c99226aa87fe x86/topology: use weak version of arch_unregister_cpu()
+8e648c011f34 x86/topology: Switch over to GENERIC_CPU_DEVICES
+d78aba4f20f6 arm64: convert to arch_cpu_is_hotpluggable()
+85000d474990 arm64: setup: Switch over to GENERIC_CPU_DEVICES using arch_register_cpu()
+6ccea992445f drivers: base: Print a warning instead of panic() when register_cpu() fails
+a751935d9ccb drivers: base: Move cpu_dev_init() after node_dev_init()
+ac60940c5c70 drivers: base: add arch_cpu_is_hotpluggable()
+9113446db628 drivers: base: Implement weak arch_unregister_cpu()
+3afe4eefb90e drivers: base: Allow parts of GENERIC_CPU_DEVICES to be overridden
+0e3c47820dd9 drivers: base: Use present CPUs in GENERIC_CPU_DEVICES
+8441c7c97519 ACPI: Move ACPI_HOTPLUG_CPU to be disabled on arm64 and riscv
+b4747245d876 Loongarch: remove arch_*register_cpu() exports
+eec386129866 x86/topology: remove arch_*register_cpu() exports
+c268384c04ed x86: intel_epb: Don't rely on link order
+59d8f494c95b arch_topology: Make register_cpu_capacity_sysctl() tolerant to late CPUs
+853f84d34f8f arm64, irqchip/gic-v3, ACPI: Move MADT GICC enabled check into a helper
+7841fd7ddf7d ACPI: scan: Rename acpi_scan_device_not_present() to be about enumeration
+af5d22753af9 ACPI: scan: Use the acpi_device_is_present() helper in more places
+649fdc2cc0a3 memcg: remove unused do_memsw_account in memcg1_stat_format
+a55e054c7730 memcg: expose swapcache stat for memcg v1
+1e71dccdea36 mm: mlock: avoid folio_within_range() on KSM pages
+7c3687a4ac80 mm: mlock: update mlock_pte_range to handle large folio
+a1fe47f6b8f7 mm: handle large folio when large folio in VM_LOCKED VMA range
+c18393cd9d6d mm: add functions folio_in_range() and folio_within_vma()
+805540a03de1 cred: get rid of CONFIG_DEBUG_CREDENTIALS
+dd97283adaca groups: Convert group_info.usage to refcount_t
+a80823752ac0 cred: switch to using atomic_long_t
+aa21c6696cec cred: add get_cred_many and put_cred_many
+7527b2b3bdaf arch: Reserve map_shadow_stack() syscall number for all architectures
+3f723161cbe3 arch/mm/fault: fix major fault accounting when retrying under per-VMA lock
+46deabcacf1d iommu/vt-d: Set variable intel_dirty_ops to static
+07ad53d0799e iommufd/selftest: Fix _test_mock_dirty_bitmaps()
+5fcee25aafd1 iommufd/selftest: Fix page-size check in iommufd_test_dirty()
+89f4f377edd8 iommu/vt-d: Enhance capability check for nested parent domain allocation
+dc751d4180a8 iommufd/selftest: Test IOMMU_HWPT_GET_DIRTY_BITMAP_NO_CLEAR flag
+82fe01e52fb9 iommufd/selftest: Test out_capabilities in IOMMU_GET_HW_INFO
+fc6f6a2402fa iommufd/selftest: Test IOMMU_HWPT_GET_DIRTY_BITMAP
+c3528802dcd4 iommufd/selftest: Test IOMMU_HWPT_SET_DIRTY_TRACKING
+d8086722a4dd iommufd/selftest: Test IOMMU_HWPT_ALLOC_DIRTY_TRACKING
+3e1b61036ba7 iommufd/selftest: Expand mock_domain with dev_flags
+acf8e88b7f42 iommu/vt-d: Access/Dirty bit support for SS domains
+ebb4f9309c67 iommu/amd: Access/Dirty bit support in IOPTEs
+88cd90ee26ac iommu/amd: Add domain_alloc_user based domain allocation
+80b28fdfcc91 iommufd: Add a flag to skip clearing of IOPTE dirty
+6259f56d98e3 iommufd: Add capabilities to IOMMU_GET_HW_INFO
+2a12b41656fc iommufd: Add IOMMU_HWPT_GET_DIRTY_BITMAP
+d68515e3b934 iommufd: Add IOMMU_HWPT_SET_DIRTY_TRACKING
+a1cd490f405a iommufd: Add a flag to enforce dirty tracking on attach
+13d698ca6fcd iommufd: Correct IOMMU_HWPT_ALLOC_NEST_PARENT description
+aeff369a2057 iommu: Add iommu_domain ops for dirty tracking
+5547fc2e2ff7 iommufd/iova_bitmap: Move symbols to IOMMUFD namespace
+8b4907940f73 vfio: Move iova_bitmap into iommufd
+5d24db65a7d4 vfio/iova_bitmap: Export more API symbols
+139c631d938c iommufd/selftest: Rework TEST_LENGTH to test min_size explicitly
+f6032e524808 mm/vmstat: move pgdemote_* out of CONFIG_NUMA_BALANCING
+b168928248d2 mm/vmstat: move pgdemote_* to per-node stats
+ac589cc55345 mm: memcg: add THP swap out info for anonymous reclaim
+f11d5c24622f soc: hisilicon: kunpeng_hccs: Support the platform with PCC type3 and interrupt ack
+96992681f24e doc: kunpeng_hccs: Fix incorrect email domain name
+a6c2446def70 soc: hisilicon: kunpeng_hccs: Remove an unused blank line
+b45a71d15611 soc: hisilicon: kunpeng_hccs: Add failure log for no _CRS method
+0127be81d577 soc: hisilicon: kunpeng_hccs: Fix some incorrect format strings
+7ed9f8bb38e5 soc/hisilicon: kunpeng_hccs: Convert to platform remove callback returning void
+bbf3939d2211 soc: kunpeng_hccs: Migrate to use generic PCC shmem related macros
+231516693c0b hwmon: (xgene) Migrate to use generic PCC shmem related macros
+ce0237f62866 i2c: xgene-slimpro: Migrate to use generic PCC shmem related macros
+569155d2912d ACPI: PCC: Add PCC shared memory region command and status bitfields
+d7ed92ba92a1 iommu/vt-d: Add domain_alloc_user op
+57ecbd844748 iommufd/selftest: Add domain_alloc_user() support in iommu mock
+f7aa9d197ed3 iommufd/selftest: Iterate idev_ids in mock_domain's alloc_hwpt test
+587f3e904db8 iommufd: Support allocating nested parent domain
+c87b597345bf iommufd: Flow user flags for domain allocation to domain_alloc_user()
+ce6c77424118 iommufd: Use the domain_alloc_user() op for domain allocation
+b900c11e0655 iommu: Add new iommu op to create domains owned by userspace
+408e8cee73ec sched/fair: Use candidate prev/recent_used CPU if scanning failed for cluster wakeup
+9697aa027448 sched/fair: Scan cluster before scanning LLC in wake-up path
+40f1797a4206 x86/resctrl: Display RMID of resource group
+7c0cfa9dccb5 x86/resctrl: Add support for the files of MON groups only
+f72f80c7df93 x86/resctrl: Display CLOSID for resource group
+d6812410741a x86/resctrl: Introduce "-o debug" mount option
+7e6e783fdcd2 x86/resctrl: Move default group file creation to mount
+f526865dae16 x86/resctrl: Unwind properly from rdt_enable_ctx()
+5655fc26d3ed x86/resctrl: Rename rftype flags for consistency
+139b5aca352f x86/resctrl: Simplify rftype flag definitions
+97fadfe0cb8c x86/resctrl: Add multiple tasks to the resctrl group at once
+f6435c273e9d x86/resctrl: Fix remaining kernel-doc warnings
+baa09be27669 perf/x86/intel/uncore: Support Sierra Forest and Grand Ridge
+b4617664347a perf/x86/intel/uncore: Support IIO free-running counters on GNR
+72ee64baab02 perf/x86/intel/uncore: Support Granite Rapids
+3676d4b890a5 perf/x86/uncore: Use u64 to replace unsigned for the uncore offsets array
+f7451ae03c2d perf/x86/intel/uncore: Generic uncore_get_uncores and MMIO format of SPR
+93a152e497f6 x86/setup: Make relocated_ramdisk a local variable of relocate_initrd()
+4be77cc4427d x86/microcode/intel: Add a minimum required revision for late loading
+7886e1d426c0 x86/microcode: Prepare for minimal revision check
+fd303092c95e x86/microcode: Handle "offline" CPUs correctly
+662abe7f84cd x86/apic: Provide apic_force_nmi_on_cpu()
+0db0e2eb5ee3 x86/microcode: Protect against instrumentation
+7aba545dd277 x86/microcode: Rendezvous and load in NMI
+658d440586ca x86/microcode: Replace the all-in-one rendevous handler
+0a69ecd50634 x86/microcode: Provide new control functions
+a7868493b0cd x86/microcode: Add per CPU control field
+914d03f32790 x86/microcode: Add per CPU result state
+c0678472c3b9 x86/microcode: Sanitize __wait_for_cpus()
+d80a20730029 x86/microcode: Clarify the late load logic
+e975d7b5eda4 x86/microcode: Handle "nosmt" correctly
+17acf90d5ace x86/microcode: Clean up mc_cpu_down_prep()
+589b78fa58ff x86/microcode: Get rid of the schedule work indirection
+c84b2cc4635f x86/microcode: Mop up early loading leftovers
+cdf5b020d2ae x86/microcode/amd: Use cached microcode for AP load
+d1497a532e54 x86/microcode/amd: Cache builtin/initrd microcode early
+60948c346ce4 x86/microcode/amd: Cache builtin microcode too
+47aafe8e7b11 x86/microcode/amd: Use correct per CPU ucode_cpu_info
+5c7cefad8e88 x86/microcode: Remove pointless apply() invocation
+c96af5207922 x86/microcode/intel: Rework intel_find_matching_signature()
+3dea3372a726 x86/microcode/intel: Reuse intel_cpu_collect_info()
+fc0918cccf21 x86/microcode/intel: Rework intel_cpu_collect_info()
+6187f14ba419 x86/microcode/intel: Unify microcode apply() functions
+22007c89d2a3 x86/microcode/intel: Switch to kvmalloc()
+795f6c5f3ceb x86/microcode/intel: Save the microcode only after a successful late-load
+c96aeeebc509 x86/microcode/intel: Simplify early loading
+c3ef7ddb29c0 x86/microcode/intel: Cleanup code further
+2563eaa71154 x86/microcode/intel: Simplify and rename generic_load_microcode()
+aa5d6f460b47 x86/microcode/intel: Simplify scan_microcode()
+6349ddd77987 x86/microcode/intel: Rip out mixed stepping support for Intel CPUs
+a00f4db18f81 x86/microcode/32: Move early loading after paging enable
+d5c27d76f600 x86/boot/32: Temporarily map initrd for microcode loading
+462e35463f3b x86/microcode: Provide CONFIG_MICROCODE_INITRD32
+60f389afd7f2 x86/boot/32: Restructure mk_early_pgtbl_32()
+3f7efa77605c x86/boot/32: De-uglify the 2/3 level paging difference in mk_early_pgtbl_32()
+41b8827b8f94 x86/boot: Use __pa_nodebug() in mk_early_pgtbl_32()
+0236238b47a1 x86/boot/32: Disable stackprotector and tracing for mk_early_pgtbl_32()
+979e8ac3e423 x86/microcode/amd: Fix snprintf() format string warning in W=1 build
+b62011467763 perf/x86/intel/cstate: Add Grand Ridge support
+1fcb956ea1ef perf/x86/intel/cstate: Add Sierra Forest support
+7cc8ab12e606 x86/smp: Export symbol cpu_clustergroup_mask()
+bfe02fc3e150 perf/x86/intel/cstate: Cleanup duplicate attr_groups
+812d9339494a perf/x86/intel: Support branch counters logging
+78c459a010a3 perf/x86/intel: Reorganize attrs and is_visible
+06364f693b09 perf: Add branch_sample_call_stack
+05418157b069 perf/x86: Add PERF_X86_EVENT_NEEDS_BRANCH_STACK flag
+1c36084b687d perf: Add branch stack counters
+55fdcf0b13b8 mm/page_owner: record and dump free_pid and free_tgid
+54d11be6bbcd tools/mm: update the usage output to be more organized
+e2e7475e3ee8 tools/mm: fix the default case for page_owner_sort
+de63c0e3569c tools/mm: filter out timestamps for correct collation
+5dc8025d98ce tools/mm: remove references to free_ts from page_owner_sort
+68019af10020 mm/page_owner: remove free_ts from page_owner output
+54c9c9bb3b93 Documentation/x86: Document resctrl's new sparse_masks
+ad226e522fc7 x86/resctrl: Add sparse_masks file in info
+63186094d95d x86/resctrl: Enable non-contiguous CBMs in Intel CAT
+03a649b3c364 x86/resctrl: Rename arch_has_sparse_bitmaps
+84752ad4dd91 Revert "drm/prime: Unexport helpers for fd/handle conversion"
+b3623a928a55 dm-raid: delay flushing event_work() after reconfig_mutex is released
+97229215a72a md/raid1: support read error check
+a17e3924341b md: factor out a helper exceed_read_errors() to check read_errors
+dcf314ad997e md: Whenassemble the array, consult the superblock of the freshest device
+5569e4eda000 md/raid1: remove unnecessary null checking
+6b356a47d716 md: split MD_RECOVERY_NEEDED out of mddev_resume
+ebf9bfa3b21c md: fix stopping sync thread
+34bf97db857d md: fix missing flush of sync_work
+a69499fc7834 md: synchronize flush io with array reconfiguration
+1d5e64190b39 md/md-multipath: remove rcu protection to access rdev from conf
+0c90271dd596 md/raid5: remove rcu protection to access rdev from conf
+c3caea3fe575 md/raid1: remove rcu protection to access rdev from conf
+17b0bb397265 md/raid10: remove rcu protection to access rdev from conf
+f8288c943426 md: remove flag RemoveSynchronized
+5833db2554c1 Revert "md/raid5: Wait for MD_SB_CHANGE_PENDING in raid5d"
+3bc48328d081 md: bypass block throttle for superblock update
+f75d4cc84711 md: cleanup pers->prepare_suspend()
+c446504c77e2 md-cluster: check for timeout while a new disk adding
+bee6a5fcc359 md: rename __mddev_suspend/resume() back to mddev_suspend/resume()
+7753859a0e43 md: remove old apis to suspend the array
+775a4f5d320f md: suspend array in md_start_sync() if array need reconfiguration
+7935963d1794 md/raid5: replace suspend with quiesce() callback
+3d0da66d34e3 md/md-linear: cleanup linear_add()
+bf56ce5349c1 md: cleanup mddev_create/destroy_serial_pool()
+7a7fe7759713 md: use new apis to suspend array before mddev_create/destroy_serial_pool
+4aa7611c6843 md: use new apis to suspend array for ioctls involed array reconfiguration
+9317bed14a4c md: use new apis to suspend array for adding/removing rdev from state_store()
+b0f833492ca9 md: use new apis to suspend array for sysfs apis
+01e2babab7ae md/raid5: use new apis to suspend array
+045cc25644be md/raid5-cache: use new apis to suspend array
+0bea2e0059fb md/md-bitmap: use new apis to suspend array for location_store()
+5ba32545b3a2 md/dm-raid: use new apis to suspend array
+42032cb27b67 md: add new helpers to suspend/resume and lock/unlock array
+a5a443bf74cc md: add new helpers to suspend/resume array
+1c0fe40a2335 md: replace is_md_suspended() with 'mddev->suspended' in md_check_recovery()
+ff201aa94801 md/raid5-cache: use READ_ONCE/WRITE_ONCE for 'conf->log'
+973bce979fc6 md: use READ_ONCE/WRITE_ONCE for 'suspend_lo' and 'suspend_hi'
+9dfd375fae6b md/raid1: don't split discard io for write behind
+cf74dd8db77d md: do not require mddev_lock() for all options in array_state_store()
+c9e5c6312d3a md: simplify md_seq_ops
+9e417af009f7 md: factor out a helper from mddev_put()
+b3b114993e5c md: replace deprecated strncpy with memcpy
+8a255d17d3d7 md: don't check 'mddev->pers' and 'pers->quiesce' from suspend_lo_store()
+f9561ca3de0a md: don't check 'mddev->pers' from suspend_hi_store()
+4ec63eb43964 md-bitmap: suspend array earlier in location_store()
+067f81cda8cc md-bitmap: remove the checking of 'pers->quiesce' from location_store()
+d9ae4d952e5e md: initialize 'writes_pending' while allocating mddev
+d6095cb268fa md: initialize 'active_io' while allocating mddev
+000b681aec41 md: delay remove_and_add_spares() for read only array to md_start_sync()
+a2d7490a4b86 md: factor out a helper rdev_addable() from remove_and_add_spares()
+22444f676bb1 md: factor out a helper rdev_is_spare() from remove_and_add_spares()
+8224fee348dd md: factor out a helper rdev_removeable() from remove_and_add_spares()
+345e4f239850 md: delay choosing sync action to md_start_sync()
+7b9d159ccc30 md: factor out a helper to choose sync action from md_check_recovery()
+ece519eeedc5 md: use separate work_struct for md_start_sync()
+c4069ab39e78 sched/psi: Bail out early from irq time accounting
+b30c618dc3e5 sched: Add cpus_share_resources API
+ab0f78eb211e drm/radeon: check the alloc_workqueue return value in radeon_crtc_init()
+fa7faa1538f3 block: Set memalloc_noio to false on device_add_disk() error path
+15ea7686359b block: add check of 'minors' and 'first_minor' in device_add_disk()
+6c595a24ba76 block: add check that partition length needs to be aligned with block size
+0cf88690681c platform/x86/intel/ifs: ARRAY BIST for Sierra Forest
+c7991a365b13 platform/x86/intel/ifs: Add new error code
+1e4abe3714f7 platform/x86/intel/ifs: Add new CPU support
+48fd5756bcba platform/x86/intel/ifs: Metadata validation for start_chunk
+2c668c0bbfd6 platform/x86/intel/ifs: Validate image size
+ed26edd569b8 platform/x86/intel/ifs: Gen2 Scan test support
+4ee5ee54fc69 platform/x86/intel/ifs: Gen2 scan image loading
+6eff15ea8c2f platform/x86/intel/ifs: Refactor image loading code
+316991aaafd2 platform/x86/intel/ifs: Store IFS generation number
+6fc02dd4f71c iommu/iova: Manage the depot list size
+914d0691bee9 iommu/iova: Make the rcache depot scale better
+e7a5dd552882 nbd: pass nbd_sock to nbd_read_reply() instead of index
+2eb06d47f988 nbd: fix null-ptr-dereference while accessing 'nbd->config'
+58952d414aab nbd: factor out a helper to get nbd_config without holding 'config_lock'
+9d51c7dcd679 nbd: fold nbd config initialization into nbd_alloc_config()
+27760ff360d6 ubi: block: Fix use-after-free in ubiblock_cleanup
+6b82aeef359e ipv4: igmp: fix refcnt uaf issue when receiving igmp query packet
+4755ad4c78c6 xfs: abort intent items when recovery intents fail
+066320e64493 xfs: factor out xfs_defer_pending_abort
+8aac3113d224 erofs: fix NULL dereference of dif->bdev_handle in fscache mode
+b7837a718e57 bcache: Fixup error handling in register_cache()
+4cea6782ceed xfs: Convert to bdev_open_by_path()
+ce4eb41ce2ab reiserfs: Convert to bdev_open_by_dev/path()
+4023dbe0ac2a ocfs2: Convert to use bdev_open_by_dev()
+a4aad94c1393 nfs/blocklayout: Convert to use bdev_open_by_dev/path()
+24bc9c5842b7 jfs: Convert to bdev_open_by_dev()
+b92714095ad8 f2fs: Convert to bdev_open_by_dev/path()
+dc477394ceb9 ext4: Convert to bdev_open_by_dev()
+9bbb5757d105 erofs: Convert to use bdev_open_by_path()
+7d79673b1259 btrfs: Convert to bdev_open_by_path()
+353283ea5581 fs: Convert to bdev_open_by_dev()
+542677adb078 mm/swap: Convert to use bdev_open_by_dev()
+35143f27ceec PM: hibernate: Drop unused snapshot_test argument
+7f17d15e3e01 PM: hibernate: Convert to bdev_open_by_dev()
+631d262bd574 scsi: target: Convert to bdev_open_by_path()
+2595f8fca8e5 s390/dasd: Convert to bdev_open_by_path()
+62636ff11a8c nvmet: Convert to bdev_open_by_path()
+f66877d29f24 mtd: block2mtd: Convert to bdev_open_by_dev/path()
+114a27ac8701 md: Convert to bdev_open_by_dev()
+700103ef44f1 dm: Convert to bdev_open_by_dev()
+662c2fc58fed bcache: Convert to bdev_open_by_path()
+21d254a43bf8 zram: Convert to use bdev_open_by_dev()
+1b24e9834f37 xen/blkback: Convert to bdev_open_by_dev()
+4b9acce99b82 rnbd-srv: Convert to use bdev_open_by_path()
+543aea3d5059 pktcdvd: Convert to bdev_open_by_dev()
+891af1a7d381 drdb: Convert to use bdev_open_by_path()
+30849623b684 block: Use bdev_open_by_dev() in disk_scan_partitions() and blkdev_bszset()
+142608d2eca0 block: Use bdev_open_by_dev() in blkdev_open()
+bd11bbc24b90 block: Provide bdev_open_* functions
+75049248483f mm, pcp: reduce detecting time of consecutive high order page freeing
+1371c0d76d3f mm, pcp: decrease PCP high if free pages < high watermark
+773ead67d86b mm: tune PCP high automatically
+0eaa9399f651 mm: add framework for PCP high auto-tuning
+a1ed54291078 mm, page_alloc: scale the number of pages that are batch allocated
+c5076011268b mm: restrict the pcp batch scale factor to avoid too long latency
+df67a5fcfed8 mm, pcp: reduce lock contention for draining high-order pages
+3a6bf92b0ddb cacheinfo: calculate size of per-CPU data cache slice
+d6073fed896a mm, pcp: avoid to drain PCP when process exit
+0021408517b4 mm: handle write faults to RO pages under the VMA lock
+83f90f215ee3 mm: handle read faults under the VMA lock
+78c346ca8085 mm: handle COW faults under the VMA lock
+4ec043215bc2 mm: handle shared faults under the VMA lock
+849b94c073b0 mm: call wp_page_copy() under the VMA lock
+9f2254c43dfb mm: make lock_folio_maybe_drop_mmap() VMA lock aware
+abdb3a3eb09a mm: hugetlb: skip initialization of gigantic tail struct pages if freed by HVO
+c37d1a01535e memblock: introduce MEMBLOCK_RSRV_NOINIT flag
+ec2f391993d1 memblock: pass memblock_type to memblock_setclr_flag
+3e65e1040ce8 mm: hugetlb_vmemmap: use nid of the head page to reallocate it
+8760e27b7c78 mm: remove page_cpupid_xchg_last()
+41f28dae1335 mm: use folio_xchg_last_cpupid() in wp_page_reuse()
+148fb2c9e53d mm: convert wp_page_reuse() and finish_mkwrite_fault() to take a folio
+7a9643c0841e mm: make finish_mkwrite_fault() static
+dca02626eb6e mm: huge_memory: use folio_xchg_last_cpupid() in __split_huge_page_tail()
+5e9bf0ded9e6 mm: migrate: use folio_xchg_last_cpupid() in folio_migrate_flags()
+06863d87e3e1 sched/fair: use folio_xchg_last_cpupid() in should_numa_migrate_memory()
+65d87e5d9f1c mm: add folio_xchg_last_cpupid()
+281916243ba1 mm: remove xchg_page_access_time()
+b2f828fc50c0 mm: huge_memory: use a folio in change_huge_pmd()
+8567712fd78d mm: mprotect: use a folio in change_pte_range()
+202662df7c24 sched/fair: use folio_xchg_access_time() in numa_hint_fault_latency()
+724e249860b3 mm: add folio_xchg_access_time()
+9f25675195c2 mm: remove page_cpupid_last()
+029a52a1cf81 mm: huge_memory: use folio_last_cpupid() in __split_huge_page_tail()
+71f191e2ca2a mm: huge_memory: use folio_last_cpupid() in do_huge_pmd_numa_page()
+28e1ec746768 mm: memory: use folio_last_cpupid() in do_numa_page()
+80b07f5dd6e3 mm: add folio_last_cpupid()
+0ed53316334b mm_types: add virtual and _last_cpupid into struct folio
+4553d52ca97b sched/numa, mm: make numa migrate functions to take a folio
+a8e9b2f012c7 mm: mempolicy: make mpol_misplaced() to take a folio
+bf7c2ab76459 mm: memory: make numa_migrate_prep() to take a folio
+d5e6c8d57900 mm: memory: use a folio in do_numa_page()
+4b01379687ca mm: huge_memory: use a folio in do_huge_pmd_numa_page()
+a7b728b5218e mm: memory: add vm_normal_folio_pmd()
+eef3bfa712bc mm: migrate: remove isolated variable in add_page_for_migration()
+a0dfe2356807 mm: migrate: remove PageHead() check for HugeTLB in add_page_for_migration()
+23f2833ef7df mm: migrate: use a folio in add_page_for_migration()
+51fb69aab3d6 mm: migrate: use __folio_test_movable()
+3e291cd5e4b5 mm: migrate: convert migrate_misplaced_page() to migrate_misplaced_folio()
+4ed74acc5363 mm: migrate: convert numamigrate_isolate_page() to numamigrate_isolate_folio()
+feae1075b9c8 mm: migrate: remove THP mapcount check in numamigrate_isolate_page()
+1bb7f302ea5c mm: migrate: remove PageTransHuge check in numamigrate_isolate_page()
+01d0dd53ea70 net: sched: sch_qfq: Use non-work-conserving warning handler
+1a2d405c0081 Merge branch 'b53-docs'
+9435d3ace68a staging: crypto: skein: rename enums
+95f1840a7e76 staging: crypto: skein: rename camelcase vars
+68ace624a6cd staging: crypto: skein: rename camelcase functions
+a2871c62e186 tpm: Add support for Atmel I2C TPMs
+12f7a505331e netfilter: add user-space connection tracking helper infrastructure
+1754aab9bb86 mtd: ATMEL, AVR32: inline nand partition table access
+0ce5fabe59d7 mfd: mfd_cell is now implicitly available to ab3550 driver
+c5e7f5a38a7e [WATCHDOG] ar7_wdt: fix path to ar7-specific headers
+1744a21d57d9 trace: annotate bitfields in struct ring_buffer_event
+fc7d0c9f2122 kmemcheck: introduce bitfield API
+ac61a7579625 kmemcheck: add opcode self-testing at boot
+eb63657e1314 x86: unify pte_hidden
+9d31c5068b85 x86: make _PAGE_HIDDEN conditional
+0a4af3b09309 kmemcheck: make kconfig accessible for other architectures
+7d46d9e6dbff kmemcheck: enable in the x86 Kconfig
+b1eeab67682a kmemcheck: add hooks for the page allocator
+9b5cab31897e kmemcheck: add hooks for page- and sg-dma-mappings
+c175eea466e7 slab: add hooks for kmemcheck
+5a896d9e7c92 slub: add hooks for kmemcheck
+d7002857dee6 kmemcheck: add DMA hooks
+2dff440525f8 kmemcheck: add mm functions
+f85612967c93 x86: add hooks for kmemcheck
+dfec072ecd35 kmemcheck: add the kmemcheck core
+8eae985f0813 slab: move struct kmem_cache to headers
+7788fae6cce6 [XFS] allow enabling CONFIG_XFS_DEBUG
+b5254eee7994 pasemi_mac: use buffer index pointer in clean_rx()
+926b50f92a30 [NETFILTER]: Add new PPTP conntrack and NAT helper
